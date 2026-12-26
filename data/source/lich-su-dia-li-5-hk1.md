@@ -30,7 +30,7 @@
 
 ### [Trang 6]
 **Hình 3. Bản đồ hành chính Việt Nam năm 2025**
-- Bản đồ phụ: *Việt Nam trong Đông Nam Á* (giáp Biển Đông, Thái Bình Dương ở phía đông; Trung Quốc phía bắc; Lào, Cam-pu-chia phía tây; gần Mi-an-ma, Thái Lan, Ma-lai-xi-a, Xin-ga-po, In-đô-nê-xi-a, Bru-nây, Phi-líp-pin).
+- Bản đồ phụ: *Việt Nam trong Đông Nam Á* (giáp Biển Đông; trong Đông Nam Á gồm Việt Nam, Lào, Cam-pu-chia, Mi-an-ma, Thái Lan, Ma-lai-xi-a, Xin-ga-po, In-đô-nê-xi-a, Bru-nây, Phi-líp-pin, Đông Ti-mo; phía bắc giáp Trung Quốc, phía đông hướng ra Thái Bình Dương).
 - **34 đơn vị hành chính cấp tỉnh hiển thị trên bản đồ năm 2025:**
   - *6 thành phố trực thuộc trung ương:* Hà Nội (Thủ đô), Hải Phòng, Huế, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ.
   - *28 tỉnh:* Lai Châu, Điện Biên, Sơn La, Lào Cai, Tuyên Quang, Cao Bằng, Thái Nguyên, Lạng Sơn, Bắc Ninh, Phú Thọ, Hưng Yên, Ninh Bình, Quảng Ninh, Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị, Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hoà, Lâm Đồng, Đồng Nai, Tây Ninh, Đồng Tháp, Vĩnh Long, An Giang, Cà Mau.
@@ -90,8 +90,8 @@ Vị trí địa lí có ảnh hưởng lớn đối với tự nhiên và hoạ
   - Thế kỉ XVII: các chúa Nguyễn cho lập **đội Hoàng Sa** và **đội Bắc Hải** để thu lượm sản vật, đánh bắt hải sản,... đồng thời thực thi hoạt động quản lí tại Hoàng Sa và Trường Sa.
 
 ### [Trang 18]
-- **Câu chuyện lịch sử — Đội Hoàng Sa:** Chúa Nguyễn Phúc Nguyên lập đội Hoàng Sa gồm 70 người từ xã An Vĩnh (nay thuộc **đặc khu Lý Sơn, tỉnh Quảng Ngãi**). Hằng năm từ tháng 3 đến tháng 8, họ mang lương thực đủ 6 tháng, đi 3 ngày 3 đêm bằng thuyền nhỏ ra khai thác, thu lượm sản vật. Để cầu bình an và tri ân những người đi làm nhiệm vụ, người dân đảo Lý Sơn tổ chức **lễ Khao lề thế lính Hoàng Sa**. Hình 5. Tem về đội Hoàng Sa (phát hành năm 1988).
-- **Triều Nguyễn:** Vua Minh Mạng cho vẽ *Đại Nam nhất thống toàn đồ* thể hiện rõ hai quần đảo. **Tư liệu:** Năm **1836**, vua Minh Mạng cử **Phạm Hữu Nhật** chỉ huy đội binh thuyền mang 10 bài gỗ (cột mốc) ra đo đạc, lưu dấu.
+- **Câu chuyện lịch sử — Đội Hoàng Sa:** Chúa Nguyễn Phúc Nguyên lập đội Hoàng Sa gồm 70 người từ xã An Vĩnh (nay thuộc **đặc khu Lý Sơn, tỉnh Quảng Ngãi**). Hằng năm từ tháng 3 đến tháng 8, họ giong buồm vượt biển trên những chiếc thuyền câu nhỏ bé, mang lương thực đủ ăn trong sáu tháng, đi ba ngày ba đêm ra khai thác, thu lượm sản vật. Để cầu bình an và tri ân những người đi làm nhiệm vụ, người dân đảo Lý Sơn tổ chức **lễ Khao lề thế lính Hoàng Sa**. Hình 5. Tem về đội Hoàng Sa (phát hành năm 1988).
+- **Triều Nguyễn:** Vua Minh Mạng cho vẽ *Đại Nam nhất thống toàn đồ* thể hiện rõ hai quần đảo. **Tư liệu:** Năm **1836**, vua Minh Mạng cử **Phạm Hữu Nhật** chỉ huy đội binh thuyền mang 10 bài gỗ (cột mốc) ra đo đạc, lưu dấu (mặt bài khắc: *"Minh Mệnh thứ 17, năm Bính Thân... Phạm Hữu Nhật vâng mệnh đi Hoàng Sa trông nom, đo đạc đến đây lưu dấu để ghi nhớ"*).
 - **Thời Pháp thuộc:** lập đơn vị hành chính, dựng bia năm **1938** (Hình 6).
 
 ### [Trang 19]
@@ -170,7 +170,7 @@ Vị trí địa lí có ảnh hưởng lớn đối với tự nhiên và hoạ
 ### [Trang 43]
 - **Câu chuyện lịch sử — Lý Thường Kiệt và cuộc kháng chiến chống quân Tống:**
   - Chủ trương: *"ngồi yên đợi giặc không bằng đem quân đánh trước để chặn mũi nhọn của giặc"* — tập kích các căn cứ của nhà Tống gần biên giới Đại Việt để giành thế chủ động.
-  - Năm **1076**, quân Tống do **Quách Quỳ** chỉ huy tiến đánh. Lý Thường Kiệt cho xây phòng tuyến bên bờ bắc **sông Như Nguyệt (tỉnh Bắc Ninh)**.
+  - Năm **1076**, quân Tống do **Quách Quỳ** chỉ huy tiến đánh. Lý Thường Kiệt cho xây phòng tuyến bên bờ bắc **sông Như Nguyệt (tỉnh Bắc Ninh)** [nguyên văn SGK 2026 in "bờ bắc"].
   - Mùa xuân năm **1077**, cho quân đánh thẳng vào doanh trại quân Tống; tương truyền ngâm vang bài thơ ***Nam quốc sơn hà*** khích lệ quân sĩ. Quân Tống thua nặng, Lý Thường Kiệt chủ động giảng hoà, Quách Quỳ rút quân về nước.
   - Hình 4. Tượng đài Lý Thường Kiệt tại đền thờ Lý Thường Kiệt (tỉnh Bắc Ninh).
 - **Luyện tập:** (1) Vẽ sơ đồ tư duy về những nét chính lịch sử Việt Nam dưới Triều Lý. (2) Kể chuyện về một nhân vật lịch sử thời Lý mà em yêu thích.
@@ -211,11 +211,11 @@ Vị trí địa lí có ảnh hưởng lớn đối với tự nhiên và hoạ
 
 ### [Trang 48]
 - Các chiến thắng quan trọng: **Đông Bộ Đầu, Chương Dương** (thành phố Hà Nội); **Tây Kết, Hàm Tử** (tỉnh Hưng Yên); đặc biệt là chiến thắng **Bạch Đằng** (**tỉnh Quảng Ninh – thành phố Hải Phòng**).
-- **Câu chuyện lịch sử — Trận thuỷ chiến trên sông Bạch Đằng năm 1288:** Quân Nguyên rút lui theo đường thuỷ qua sông Bạch Đằng. **Trần Quốc Tuấn** cho bố trí bãi cọc ngầm ở cửa sông. Nhân lúc thuỷ triều lên, cho thuyền nhỏ ra khiêu chiến rồi giả thua nhử địch lọt vào trận địa mai phục đúng lúc thuỷ triều rút nhanh. Quân hai bên bờ đổ ra tấn công, thuyền giặc vướng cọc vỡ đắm rất nhiều. Tướng giặc **Ô Mã Nhi** bị bắt sống. Hình 4. Cọc gỗ Bạch Đằng (1288).
+- **Câu chuyện lịch sử — Trận thuỷ chiến trên sông Bạch Đằng năm 1288:** Quân Nguyên rút lui theo đường thuỷ qua sông Bạch Đằng. **Trần Quốc Tuấn** cho bố trí bãi cọc ngầm ở cửa sông. Nhân lúc thuỷ triều lên, cho quân đưa thuyền ra khiêu chiến rồi giả thua bỏ chạy nhử địch lọt vào trận địa mai phục đúng lúc thuỷ triều rút nhanh. Quân hai bên bờ đổ ra tấn công, thuyền giặc vướng cọc vỡ đắm rất nhiều. Tướng giặc **Ô Mã Nhi** bị bắt sống. Hình 4. Cọc gỗ Bạch Đằng (1288).
 - Ý nghĩa: Chiến thắng Bạch Đằng (1288) kết thúc hoàn toàn cuộc kháng chiến chống quân xâm lược Mông – Nguyên, chứng tỏ tài năng quân sự xuất sắc của Trần Quốc Tuấn.
 
 ### [Trang 49]
-- Hình 5. Lược đồ chiến thắng Bạch Đằng (1288) — sông Đá Bạc, sông Giá, sông Bạch Đằng, sông Chanh, núi Tràng Kênh, Trúc Động; giữa **Hải Phòng** và **Quảng Ninh**.
+- Hình 5. Lược đồ chiến thắng Bạch Đằng (1288) — sông Đá Bạc, sông Giá, sông Cửa Cấm, sông Bạch Đằng, sông Chanh, núi Tràng Kênh, Trúc Động; giữa **Hải Phòng** và **Quảng Ninh**.
 - **Luyện tập:** (1) Hoàn thành bảng nét chính và nhân vật tiêu biểu theo 4 lĩnh vực (Chính trị, Quân đội, Giáo dục/khoa cử, Kháng chiến). (2) Giới thiệu về một nhân vật thời nhà Trần.
 
 ---
@@ -244,7 +244,7 @@ Vị trí địa lí có ảnh hưởng lớn đối với tự nhiên và hoạ
 ### [Trang 53]
 - Dân gian có câu nhớ ơn: *"Hăm mốt Lê Lai, hăm hai Lê Lợi"* (giỗ Lê Lai ngày 21–8 âm lịch, giỗ Lê Lợi ngày 22–8 âm lịch).
 - *b) Chiến thắng Chi Lăng:* Trận đánh tiêu biểu và quyết định của khởi nghĩa Lam Sơn.
-- **Câu chuyện lịch sử — Trận Chi Lăng:** Ải Chi Lăng (**xã Chi Lăng, tỉnh Lạng Sơn**) là thung lũng nhỏ dài hơn 4 km, hai bên núi đá hiểm trở. Khi Lê Lợi bao vây **Đông Quan (thành phố Hà Nội)**, tướng nhà Minh là **Liễu Thăng** kéo viện binh qua Lạng Sơn. Nghĩa quân giả thua nhử kị binh địch vào cánh đồng lầy rồi phục kích từ hai sườn núi; **Liễu Thăng** trúng mũi lao chết bên sườn núi **Mã Yên**, hơn một vạn viện binh bị tiêu diệt. Hình 3. Lược đồ trận Chi Lăng (Pha Luỹ, Khâu Ôn, Ải Lưu, Chi Lăng, sông Kì Cùng, sông Thương, hồ Cấm Sơn).
+- **Câu chuyện lịch sử — Trận Chi Lăng:** Ải Chi Lăng (**xã Chi Lăng, tỉnh Lạng Sơn**) là thung lũng nhỏ dài hơn 4 km, hai bên núi đá hiểm trở. Khi Lê Lợi bao vây **Đông Quan (thành phố Hà Nội)**, tướng nhà Minh là **Liễu Thăng** kéo viện binh qua Lạng Sơn. Nghĩa quân giả thua nhử kị binh địch vào cánh đồng lầy rồi phục kích từ hai sườn núi; **Liễu Thăng** trúng mũi lao chết bên sườn núi **Mã Yên**, hơn một vạn viện binh bị tiêu diệt. Hình 3. Lược đồ trận Chi Lăng (Pha Luỹ, Khâu Ôn, Ải Lưu, Chi Lăng, sông Kỳ Cùng, sông Thương, hồ Cấm Sơn).
 
 ### [Trang 54]
 **2. Triều Hậu Lê và công cuộc xây dựng đất nước**

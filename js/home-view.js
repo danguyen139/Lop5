@@ -38,7 +38,7 @@ export function renderHome(mainSlot, { subjects, progress, onOpenSubject }) {
     const ready = subj.status === 'ready';
     const done = ready ? countSubjectAnswers(progress, subj.id) : 0;
     const metaText = ready
-      ? (done > 0 ? `Đã học ${done} câu • Bấm để tiếp tục` : '6 bài • 106 câu hỏi sẵn sàng')
+      ? (done > 0 ? `Đã học ${done} câu • Bấm để tiếp tục` : '6 bài • 124 câu hỏi sẵn sàng')
       : null;
     const card = el('button', {
       type: 'button',

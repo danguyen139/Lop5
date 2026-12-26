@@ -20,6 +20,6 @@ Nguồn tham chiếu: SGK *Kết nối tri thức với cuộc sống* — bản
 ## Tính năng chính
 
 - **Sơ đồ Mindmap responsive:** Cây nhánh ngang trên PC/iPad ngang, cây dọc trên iPad dọc/điện thoại, kèm chế độ **Che từ khóa**.
-- **Trắc nghiệm (64 câu):** Phản hồi ngay kèm giải thích ngắn và dẫn chiếu trang SGK.
-- **Tự luận kết hợp (42 câu):** 24 câu điền khuyết chấm chuẩn hoá tiếng Việt 2 tầng (nhắc lỗi thiếu dấu chưa tính sai) và 18 câu tự luận mở kèm đáp án mẫu & checklist ý chính.
+- **Trắc nghiệm (80 câu):** Phản hồi ngay kèm giải thích ngắn và dẫn chiếu trang SGK.
+- **Tự luận kết hợp (44 câu):** 26 câu điền khuyết chấm chuẩn hoá tiếng Việt 2 tầng (nhắc lỗi thiếu dấu chưa tính sai) và 18 câu tự luận mở kèm đáp án mẫu & checklist ý chính.
 - **Thống kê Mastery (`localStorage`):** Hiển thị Đã học, Đúng, Sai, Tỷ lệ %; hỗ trợ Reset theo môn và Xuất/Nhập sao lưu JSON.
