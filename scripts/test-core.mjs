@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 
 import { loadSubjects, loadSubjectBundle, clearDataCache } from '../js/data-loader.js';
 import {
@@ -12,6 +13,7 @@ import {
   importProgressJson,
 } from '../js/storage-service.js';
 import {
+  normalizeText,
   normalizeNumericAndDate,
   gradeFillAnswer,
   evaluateEssayKeywords,
@@ -152,4 +154,40 @@ test('data-loader: relative fetch, trailing slash trim, failure non-caching & ca
   await loadSubjectBundle(subjects[0], bundleFetch);
   assert.equal(urls.length, 3);
   assert.ok(urls.includes('./data/s1/lessons.json'));
+});
+
+test('questions bank: balanced MCQ, zero placeholder leaks, deduped rubrics & Grade 5 variants', () => {
+  const qs = JSON.parse(fs.readFileSync(new URL('../data/lich-su-dia-li/questions.json', import.meta.url), 'utf8'));
+  const byId = new Map(qs.map((q) => [q.id, q]));
+  const mcqs = qs.filter((q) => q.type === 'mcq');
+  const overall = [0, 0, 0, 0];
+  const perLesson = new Map();
+  for (const q of mcqs) {
+    overall[q.answerIndex] += 1;
+    const arr = perLesson.get(q.lessonId) ?? [0, 0, 0, 0];
+    arr[q.answerIndex] += 1;
+    perLesson.set(q.lessonId, arr);
+  }
+  for (const c of overall) assert.ok(c >= mcqs.length * 0.2 && c <= mcqs.length * 0.3, `unbalanced MCQ: ${overall}`);
+  for (const [lid, arr] of perLesson) assert.ok(arr.every((c) => c >= 2), `lesson ${lid} skewed: ${arr}`);
+
+  for (const q of qs.filter((x) => x.type === 'fill')) {
+    const ph = String(q.placeholder ?? '').replace(/^ví dụ:\s*/i, '');
+    if (ph) assert.notEqual(gradeFillAnswer(ph, q).match, 'exact', `placeholder leak in ${q.id}`);
+  }
+  for (const q of qs.filter((x) => x.type === 'essay')) {
+    for (const pt of q.rubricPoints) {
+      const seen = pt.keywords.map((k) => normalizeText(k));
+      assert.equal(new Set(seen).size, seen.length, `dup rubric kw in ${q.id}: ${pt.text}`);
+    }
+  }
+  assert.equal(gradeFillAnswer('Trần Hưng Đạo', byId.get('lsdl5-b10-fill-03')).match, 'exact');
+  assert.equal(gradeFillAnswer('thầy Chu Văn An', byId.get('lsdl5-b10-fill-04')).match, 'exact');
+  assert.equal(gradeFillAnswer('Trạng nguyên Lương Thế Vinh', byId.get('lsdl5-b12-fill-04')).match, 'exact');
+  assert.equal(gradeFillAnswer('34 đơn vị hành chính', byId.get('lsdl5-b01-fill-01')).match, 'exact');
+  assert.equal(gradeFillAnswer('năm 208 trước Công nguyên', byId.get('lsdl5-b05-fill-02')).match, 'exact');
+  assert.equal(gradeFillAnswer('chữ S', byId.get('lsdl5-b01-fill-05')).match, 'exact');
+  assert.equal(gradeFillAnswer('chu s', byId.get('lsdl5-b01-fill-05')).match, 'wrong');
+  const p3 = evaluateEssayKeywords('Em không nhớ cách cân con voi', byId.get('lsdl5-b12-essay-03').rubricPoints)[2];
+  assert.equal(p3.isMatched, false);
 });
