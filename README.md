@@ -22,6 +22,7 @@ Sau đó mở `http://127.0.0.1:8055/Lop5/`. (Truy cập gốc `/` sẽ trả 40
 python scripts/validate-data.py
 python scripts/check-relative-paths.py
 node --test scripts/test-core.mjs
+node --test scripts/test-effects.mjs
 ```
 
 ## Tài liệu dự án

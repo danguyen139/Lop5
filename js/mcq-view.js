@@ -3,6 +3,7 @@
  * retry support, and live progress getter.
  */
 
+import { playAnswerEffect, playQuestionEnter } from './answer-effects.js';
 import { createIcon, el, makeButton, makeFeedbackBox, makeSelect } from './ui-helpers.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -39,6 +40,13 @@ export function createMcqController(container, { lessons, questions, getProgress
     deck = list;
     index = 0;
     localChoice = null;
+  }
+
+  function goTo(step) {
+    index += step;
+    localChoice = null;
+    render();
+    playQuestionEnter(container, step);
   }
 
   function render() {
@@ -98,8 +106,10 @@ export function createMcqController(container, { lessons, questions, getProgress
         disabled: locked,
         onClick: () => {
           localChoice = i;
-          onAnswer(q.id, i === q.answerIndex ? 'correct' : 'wrong');
+          const status = i === q.answerIndex ? 'correct' : 'wrong';
+          onAnswer(q.id, status);
           render();
+          playAnswerEffect(container, q.id, status);
         },
       }, el('span', { className: 'option-key', textContent: LETTERS[i] }), el('span', { className: 'option-text', textContent: optText }));
       if (icon) btn.append(icon);
@@ -119,10 +129,10 @@ export function createMcqController(container, { lessons, questions, getProgress
 
     const nav = el('div', { className: 'quiz-nav' },
       el('div', { className: 'quiz-nav__group' },
-        makeButton('Câu trước', { iconName: 'back', disabled: index === 0, onClick: () => { index -= 1; localChoice = null; render(); } }),
+        makeButton('Câu trước', { iconName: 'back', disabled: index === 0, onClick: () => goTo(-1) }),
         makeButton('Làm lại câu này', { iconName: 'reset', disabled: !locked, onClick: () => { localChoice = null; render(); } })
       ),
-      makeButton('Câu tiếp theo', { iconName: 'next', className: 'btn btn--primary', disabled: index >= deck.length - 1, onClick: () => { index += 1; localChoice = null; render(); } })
+      makeButton('Câu tiếp theo', { iconName: 'next', className: 'btn btn--primary', disabled: index >= deck.length - 1, onClick: () => goTo(1) })
     );
     card.append(nav);
     shell.append(card);

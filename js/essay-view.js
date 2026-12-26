@@ -5,9 +5,12 @@
  *            plus explicit self-grade buttons.
  */
 
+import { playAnswerEffect, playQuestionEnter } from './answer-effects.js';
 import { evaluateEssayKeywords } from './answer-matcher.js';
 import { renderFillBody } from './fill-question-view.js';
 import { createIcon, el, makeButton, makeSelect } from './ui-helpers.js';
+
+const FILL_EFFECTS = { exact: 'correct', wrong: 'wrong' };
 
 export function createEssayController(container, { lessons, questions, getProgress, onAnswer }) {
   const allWritten = questions.filter((q) => q.type === 'fill' || q.type === 'essay');
@@ -36,6 +39,19 @@ export function createEssayController(container, { lessons, questions, getProgre
     });
     index = 0;
     resetQuestionLocal();
+  }
+
+  function goTo(step) {
+    index += step;
+    resetQuestionLocal();
+    render();
+    playQuestionEnter(container, step);
+  }
+
+  function selfGrade(q, status) {
+    onAnswer(q.id, status);
+    render();
+    playAnswerEffect(container, q.id, status);
   }
 
   function buildRubricList(q) {
@@ -89,13 +105,13 @@ export function createEssayController(container, { lessons, questions, getProgre
           iconName: 'check',
           className: savedStatus === 'correct' ? 'btn btn--success' : 'btn',
           ariaPressed: savedStatus === 'correct',
-          onClick: () => { onAnswer(q.id, 'correct'); render(); },
+          onClick: () => selfGrade(q, 'correct'),
         }),
         makeButton('Chưa đúng / Cần ôn lại', {
           iconName: 'x',
           className: savedStatus === 'wrong' ? 'btn btn--danger' : 'btn',
           ariaPressed: savedStatus === 'wrong',
-          onClick: () => { onAnswer(q.id, 'wrong'); render(); },
+          onClick: () => selfGrade(q, 'wrong'),
         })
       );
       card.append(el('div', { className: 'model-panel' },
@@ -151,7 +167,11 @@ export function createEssayController(container, { lessons, questions, getProgre
         draft: fillDraft,
         result: fillResult,
         onDraftChange: (v) => { fillDraft = v; },
-        onResult: (res) => { fillResult = res; render(); },
+        onResult: (res) => {
+          fillResult = res;
+          render();
+          playAnswerEffect(container, q.id, FILL_EFFECTS[res.match] ?? 'nudge');
+        },
         onAnswer,
       });
     } else {
@@ -160,10 +180,10 @@ export function createEssayController(container, { lessons, questions, getProgre
 
     card.append(el('div', { className: 'quiz-nav' },
       el('div', { className: 'quiz-nav__group' },
-        makeButton('Câu trước', { iconName: 'back', disabled: index === 0, onClick: () => { index -= 1; resetQuestionLocal(); render(); } }),
+        makeButton('Câu trước', { iconName: 'back', disabled: index === 0, onClick: () => goTo(-1) }),
         makeButton('Làm lại câu này', { iconName: 'reset', onClick: () => { resetQuestionLocal(); render(); } })
       ),
-      makeButton('Câu tiếp theo', { iconName: 'next', className: 'btn btn--primary', disabled: index >= deck.length - 1, onClick: () => { index += 1; resetQuestionLocal(); render(); } })
+      makeButton('Câu tiếp theo', { iconName: 'next', className: 'btn btn--primary', disabled: index >= deck.length - 1, onClick: () => goTo(1) })
     ));
     shell.append(card);
     container.replaceChildren(shell);

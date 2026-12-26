@@ -11,6 +11,7 @@
 - **Typography:** Tiêu đề `Baloo 2` (600/700), thân bài `Be Vietnam Pro` (400–700), fallback hệ thống tiếng Việt. Body & input tối thiểu `1rem` (`16px`), số liệu thống kê dùng `tabular-nums`.
 - **Spacing & Radius:** Nhịp `4px/8px`; radius `10px` (sm), `14px` (md), `20px` (lg), `999px` (pill).
 - **Motion:** Micro-transition `150ms cubic-bezier(0.2, 0.8, 0.2, 1)` chỉ trên `transform`/`background`/`border`/`color`, đặt trong `@media (prefers-reduced-motion: no-preference)`.
+- **Hiệu ứng vui học:** nền tuyết / hoa đào rơi (trước thẻ ở trang chủ, **sau thẻ** khi học để không che chữ); đúng → pháo giấy `≤ 1.5s`, sai → rung nhẹ `360ms` rồi nhấn đáp án đúng (không để hiệu ứng sai vui hơn đúng); 3, 5, 10, 15... câu đúng liên tiếp → thông báo khen. Chỉ animate `transform`/`opacity` hoặc canvas `pointer-events: none`; luôn có nút đổi/tắt trên header và tự tắt chuyển động khi máy bật `prefers-reduced-motion`.
 
 ## Breakpoints & Layout Rules
 

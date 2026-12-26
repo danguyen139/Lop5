@@ -15,6 +15,7 @@
 - [css/layout.css](../css/layout.css) — Header, Subject Picker grid, Stats Bar, nút bấm, thanh tab.
 - [css/mindmap.css](../css/mindmap.css) — Cây Mindmap HTML/CSS thuần ngang/dọc, lesson pills (tự wrap `≥ 1024px`), nút **Che từ khóa**.
 - [css/quiz.css](../css/quiz.css) — Thẻ Trắc nghiệm, input Điền khuyết, textarea Tự luận, rubric checklist, native `<dialog>`.
+- [css/effects.css](../css/effects.css) — Lớp canvas hiệu ứng, nút đổi hiệu ứng, thông báo chuỗi câu đúng.
 
 ## Logic JavaScript (`js/`)
 
@@ -30,6 +31,11 @@
 - [js/essay-view.js](../js/essay-view.js) — Controller Tự luận kết hợp (`fill` + `essay` checklist từ khoá & tự chấm).
 - [js/backup-modal-view.js](../js/backup-modal-view.js) — Native `<dialog>` xác nhận Reset và Sao lưu/Khôi phục JSON.
 - [js/main.js](../js/main.js) — Điều phối state, tabs, mount controller một lần và truyền `getProgress()`.
+- [js/effects-settings.js](../js/effects-settings.js) — Lựa chọn hiệu ứng (`lop5:v1:effects`, tách khỏi tiến độ) và kiểm tra `prefers-reduced-motion`.
+- [js/particle-sprites.js](../js/particle-sprites.js) — Vẽ sẵn hình tuyết, cánh hoa, sao, giấy và chỉnh cỡ canvas.
+- [js/ambient-effect.js](../js/ambient-effect.js) — Nền tuyết / hoa đào rơi.
+- [js/confetti-effect.js](../js/confetti-effect.js) — Pháo giấy khi trả lời đúng.
+- [js/answer-effects.js](../js/answer-effects.js) — Phản hồi chuyển động đúng/sai, chuỗi câu đúng, chuyển câu.
 
 ## Dữ liệu & Script kiểm tra (`data/`, `scripts/`)
 
@@ -39,5 +45,6 @@
 - [scripts/render-sgk-pages.py](../scripts/render-sgk-pages.py) — Render 27 trang PDF ở `220 DPI` vào `materials/pages/`.
 - [scripts/validate-data.py](../scripts/validate-data.py) — Kiểm tra schema, số câu tối thiểu, `sgkRef` theo từng bài và danh sách cụm từ cũ trước 2026.
 - [scripts/test-core.mjs](../scripts/test-core.mjs) — Bộ unit test `node:test` cho 3 module cốt lõi.
+- [scripts/test-effects.mjs](../scripts/test-effects.mjs) — Unit test chuỗi câu đúng và chế độ hiệu ứng.
 - [scripts/check-relative-paths.py](../scripts/check-relative-paths.py) — Chặn đường dẫn tuyệt đối gây lỗi trên `/Lop5/`.
 - [scripts/serve-subpath.py](../scripts/serve-subpath.py) — Server test cục bộ gắn đúng mount `/Lop5/` và MIME chuẩn trên Windows.

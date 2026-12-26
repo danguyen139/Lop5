@@ -2,6 +2,7 @@
  * Header and Subject Picker home screen view.
  */
 
+import { EFFECT_MODES, getEffectMode, nextMode, setEffectMode } from './effects-settings.js';
 import { createIcon, el, makeButton } from './ui-helpers.js';
 
 function countSubjectAnswers(progress, subjectId) {
@@ -12,6 +13,23 @@ function countSubjectAnswers(progress, subjectId) {
     if (key.startsWith(prefix)) count += 1;
   }
   return count;
+}
+
+function makeEffectsToggle() {
+  const btn = el('button', {
+    type: 'button',
+    className: 'btn fx-toggle',
+    onClick: () => { setEffectMode(nextMode(getEffectMode())); sync(); },
+  });
+  function sync() {
+    const mode = EFFECT_MODES.find((m) => m.id === getEffectMode());
+    const label = `Hiệu ứng: ${mode.label}. Bấm để đổi`;
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
+    btn.replaceChildren(createIcon(mode.icon));
+  }
+  sync();
+  return btn;
 }
 
 export function renderHeader(headerSlot, { bundle, onBackHome }) {
@@ -25,7 +43,8 @@ export function renderHeader(headerSlot, { bundle, onBackHome }) {
   const actions = bundle
     ? makeButton('Chọn môn', { iconName: 'back', className: 'btn btn--compact', onClick: onBackHome })
     : el('span', { className: 'badge badge--ready', textContent: 'Học kì 1' });
-  headerSlot.replaceChildren(el('div', { className: 'header-inner' }, brand, actions));
+  headerSlot.replaceChildren(el('div', { className: 'header-inner' }, brand,
+    el('div', { className: 'header-actions' }, makeEffectsToggle(), actions)));
 }
 
 export function renderHome(mainSlot, { subjects, progress, onOpenSubject }) {
