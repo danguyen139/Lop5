@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danguyen139.github.io/Lop5/sitemap.xml

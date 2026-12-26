@@ -1,0 +1,15 @@
+# Lop5
+
+> Ứng dụng web ôn thi Học kì 1 lớp 5 (Mindmap tương tác, Trắc nghiệm và Tự luận chấm ý chính), ưu tiên môn Lịch sử và Địa lí theo SGK Kết nối tri thức 2026.
+
+## Tổng quan
+
+- [Trang chủ (Markdown)](https://danguyen139.github.io/Lop5/index.md): Giới thiệu tính năng, phạm vi 6 bài ôn tập HK1 và nguồn SGK 2026.
+
+## Tài liệu dự án
+
+- [Tổng quan sản phẩm & PDR](https://danguyen139.github.io/Lop5/docs/project-overview-pdr.md): Mục tiêu, quy tắc thống kê Mastery và chấm tiếng Việt.
+- [Kiến trúc hệ thống](https://danguyen139.github.io/Lop5/docs/system-architecture.md): Module ES, schema tiến độ `lop5:v1:progress` và cách mở rộng thêm môn học.
+- [Hướng dẫn thiết kế UI/UX](https://danguyen139.github.io/Lop5/docs/design-guidelines.md): Design tokens, typography, breakpoint PC/iPad Air M2/mobile.
+- [Bản đồ mã nguồn](https://danguyen139.github.io/Lop5/docs/codebase-summary.md): Danh mục file mã nguồn và script kiểm tra.
+- [Hướng dẫn triển khai](https://danguyen139.github.io/Lop5/docs/deployment-guide.md): Cách chạy thử cục bộ và xuất bản GitHub Pages tại `/Lop5/`.

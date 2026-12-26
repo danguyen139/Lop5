@@ -15,6 +15,8 @@ ALLOWED_EXTERNAL = (
 )
 
 HTML_ATTR_RE = re.compile(r"""(?:href|src)=["']([^"']+)["']""")
+CANONICAL_RE = re.compile(r"""<link[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']""", re.I)
+CANONICAL_PREFIX = "https://danguyen139.github.io/Lop5"
 CSS_URL_RE = re.compile(r"""url\(["']?([^"')]+)["']?\)""")
 JS_IMPORT_RE = re.compile(r"""^\s*import\s+[^'"]*['"]([^'"]+)['"]""", re.M)
 JS_FETCH_RE = re.compile(r"""(?:fetch|fetchJson|dataPath\s*:)\s*\(?\s*['"]([^'"]+)['"]""")
@@ -55,8 +57,13 @@ def main() -> int:
     if not index_file.exists():
         print("Missing index.html", file=sys.stderr)
         return 1
-    for m in HTML_ATTR_RE.finditer(index_file.read_text(encoding="utf-8")):
-        check_target(index_file, m.group(1).strip(), False, errors)
+    html_text = index_file.read_text(encoding="utf-8")
+    canonical_urls = {m.group(1).strip() for m in CANONICAL_RE.finditer(html_text)}
+    for m in HTML_ATTR_RE.finditer(html_text):
+        target = m.group(1).strip()
+        if target in canonical_urls and target.startswith(CANONICAL_PREFIX):
+            continue
+        check_target(index_file, target, False, errors)
 
     for css_file in sorted((REPO_ROOT / "css").glob("*.css")):
         for m in CSS_URL_RE.finditer(css_file.read_text(encoding="utf-8")):
