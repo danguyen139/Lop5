@@ -1,0 +1,50 @@
+@layer reset, tokens, base, layout, components;
+
+@layer tokens {
+  :root {
+    --bg-canvas: #EFF6FF;
+    --bg-surface: #FFFFFF;
+    --bg-muted: #F1F5FD;
+    --text-primary: #0F172A;
+    --text-muted: #475569;
+    --border-default: #CBD5E1;
+    --border-subtle: #DCE7FA;
+
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --on-primary: #FFFFFF;
+    --color-primary-soft: #DBEAFE;
+
+    --color-secondary: #F59E0B;
+    --on-secondary: #0F172A;
+
+    --color-success: #15803D;
+    --color-success-bg: #DCFCE7;
+    --color-error: #DC2626;
+    --color-error-bg: #FEE2E2;
+    --on-destructive: #FFFFFF;
+    --color-amber: #B45309;
+    --color-amber-bg: #FEF3C7;
+    --focus-ring: #2563EB;
+
+    --lesson-b01: #DC2626;
+    --lesson-b03: #0284C7;
+    --lesson-b05: #15803D;
+    --lesson-b09: #4338CA;
+    --lesson-b10: #7C3AED;
+    --lesson-b12: #C2410C;
+
+    --font-display: 'Baloo 2', 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --radius-sm: 10px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-pill: 999px;
+
+    --tap-min: 44px;
+    --shadow-card: 0 4px 16px rgb(15 23 42 / 0.06), 0 1px 3px rgb(15 23 42 / 0.05);
+    --shadow-soft: 0 2px 6px rgb(37 99 235 / 0.12);
+    --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
