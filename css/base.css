@@ -58,6 +58,27 @@
     outline-offset: 2px;
   }
 
+  .skip-link {
+    position: fixed;
+    inset-block-start: -100px;
+    inset-inline-start: 0.75rem;
+    z-index: 100;
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius-md);
+    background: var(--color-primary);
+    color: var(--on-primary);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .skip-link:focus-visible {
+    inset-block-start: 0.75rem;
+  }
+
+  .lesson-strip, .tablist, .mm-viewport {
+    scrollbar-width: thin;
+  }
+
   .tabular-nums {
     font-variant-numeric: tabular-nums;
   }

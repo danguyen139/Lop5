@@ -4,21 +4,31 @@
 
 import { createIcon, el, makeButton } from './ui-helpers.js';
 
+function countSubjectAnswers(progress, subjectId) {
+  const answers = progress?.answers || {};
+  const prefix = subjectId === 'lich-su-dia-li' ? 'lsdl5-' : `${subjectId}-`;
+  let count = 0;
+  for (const key of Object.keys(answers)) {
+    if (key.startsWith(prefix)) count += 1;
+  }
+  return count;
+}
+
 export function renderHeader(headerSlot, { bundle, onBackHome }) {
   const brand = el('div', { className: 'brand-row' },
     el('div', { className: 'brand-badge' }, createIcon('book', 'app-icon app-icon--lg')),
-    el('div', {},
+    el('div', { style: { minInlineSize: '0' } },
       el('div', { className: 'brand-title', textContent: bundle ? bundle.subject.name : 'Ôn thi Lớp 5' }),
       el('div', { className: 'brand-sub', textContent: bundle ? bundle.subject.termLabel : 'Hệ thống kiến thức & Luyện thi Học kì 1' })
     )
   );
   const actions = bundle
-    ? makeButton('Chọn môn khác', { iconName: 'back', onClick: onBackHome })
+    ? makeButton('Chọn môn', { iconName: 'back', className: 'btn btn--compact', onClick: onBackHome })
     : el('span', { className: 'badge badge--ready', textContent: 'Học kì 1' });
   headerSlot.replaceChildren(el('div', { className: 'header-inner' }, brand, actions));
 }
 
-export function renderHome(mainSlot, { subjects, onOpenSubject }) {
+export function renderHome(mainSlot, { subjects, progress, onOpenSubject }) {
   const hero = el('section', { className: 'home-hero' },
     el('h1', { textContent: 'Chọn môn học để bắt đầu ôn tập' }),
     el('p', { textContent: 'Học nhanh qua sơ đồ Mindmap, luyện trắc nghiệm và tự luận có chấm ý chính. Tiến độ được lưu tự động trên thiết bị này.' })
@@ -26,6 +36,10 @@ export function renderHome(mainSlot, { subjects, onOpenSubject }) {
   const grid = el('section', { className: 'subject-grid', 'aria-label': 'Danh sách môn học' });
   for (const subj of subjects) {
     const ready = subj.status === 'ready';
+    const done = ready ? countSubjectAnswers(progress, subj.id) : 0;
+    const metaText = ready
+      ? (done > 0 ? `Đã học ${done} câu • Bấm để tiếp tục` : '6 bài • 106 câu hỏi sẵn sàng')
+      : null;
     const card = el('button', {
       type: 'button',
       className: 'subject-card',
@@ -37,7 +51,8 @@ export function renderHome(mainSlot, { subjects, onOpenSubject }) {
         el('span', { className: `badge ${ready ? 'badge--ready' : 'badge--soon'}`, textContent: ready ? 'Sẵn sàng' : 'Sắp có' })
       ),
       el('h2', { textContent: subj.name }),
-      el('p', { textContent: subj.description })
+      el('p', { textContent: subj.description }),
+      metaText ? el('span', { className: 'subject-card__meta tabular-nums', textContent: metaText }) : null
     );
     card.style.setProperty('--card-accent', subj.color || '#2563EB');
     grid.append(card);

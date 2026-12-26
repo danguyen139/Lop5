@@ -111,24 +111,26 @@ export function createMindmapController() {
     const rerender = () => render(container, { lessons, mindmaps, activeLessonId: lesson.id, onSelectLesson });
     const toolbar = el('div', { className: 'mm-toolbar' },
       el('div', { className: 'mm-toolbar__group' },
-        makeButton('Mở rộng tất cả', {
+        makeButton('Mở rộng', {
           iconName: 'expand',
+          className: 'btn btn--compact',
           onClick: () => {
             for (const id of collectParentIds(mm.branches)) collapsed.delete(id);
             rerender();
           },
         }),
-        makeButton('Thu gọn tất cả', {
+        makeButton('Thu gọn', {
           iconName: 'collapse',
+          className: 'btn btn--compact',
           onClick: () => {
             for (const id of collectParentIds(mm.branches)) collapsed.add(id);
             rerender();
           },
         })
       ),
-      makeButton(clozeMode ? 'Đang che từ khóa' : 'Che từ khóa ôn nhanh', {
+      makeButton(clozeMode ? 'Đang che từ khóa' : 'Che từ khóa', {
         iconName: clozeMode ? 'eyeOff' : 'eye',
-        className: clozeMode ? 'btn btn--active' : 'btn btn--soft',
+        className: clozeMode ? 'btn btn--compact btn--active' : 'btn btn--compact btn--soft',
         ariaPressed: clozeMode,
         onClick: () => {
           clozeMode = !clozeMode;

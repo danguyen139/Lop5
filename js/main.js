@@ -27,7 +27,7 @@ const state = {
 };
 
 const TABS = [
-  { id: 'mindmap', label: 'Sơ đồ Mindmap', icon: 'map' },
+  { id: 'mindmap', label: 'Mindmap', ariaLabel: 'Sơ đồ Mindmap', icon: 'map' },
   { id: 'mcq', label: 'Trắc nghiệm', icon: 'list' },
   { id: 'essay', label: 'Tự luận', icon: 'pen' },
 ];
@@ -35,7 +35,7 @@ const TABS = [
 function showHome() {
   state.bundle = null;
   renderHeader(headerSlot, { bundle: null });
-  renderHome(mainSlot, { subjects: state.subjects, onOpenSubject: openSubject });
+  renderHome(mainSlot, { subjects: state.subjects, progress: state.progress, onOpenSubject: openSubject });
 }
 
 async function openSubject(subj) {
@@ -118,6 +118,7 @@ function renderWorkspace() {
       className: 'tab-btn',
       role: 'tab',
       'data-tab': tab.id,
+      'aria-label': tab.ariaLabel || undefined,
       'aria-selected': String(tab.id === state.activeTab),
       tabindex: tab.id === state.activeTab ? '0' : '-1',
       onClick: () => activateTab(tab.id),

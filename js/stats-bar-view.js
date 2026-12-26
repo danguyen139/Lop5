@@ -47,7 +47,7 @@ export function renderStatsBar(container, { stats, lessons, filterLessonId, onFi
     makeStatCard('Đã học', `${stats.studied}/${stats.total}`, { iconName: 'target' }),
     makeStatCard('Đúng', String(stats.correct), { variant: 'stat-card--ok', iconName: 'check' }),
     makeStatCard('Sai', String(stats.wrong), { variant: 'stat-card--err', iconName: 'x' }),
-    makeStatCard('Tỷ lệ đúng', accuracyText, { iconName: 'list' })
+    makeStatCard('Tỷ lệ', accuracyText, { iconName: 'list' })
   );
 
   const live = el('p', {
