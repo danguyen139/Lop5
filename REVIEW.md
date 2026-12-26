@@ -22,6 +22,6 @@ Checklist kiểm tra mỗi khi thay đổi giao diện, dữ liệu hoặc đư�
 - `python scripts/validate-data.py` → `0 errors`
 - `python scripts/check-relative-paths.py` → `0 errors`
 - `node --check` từng file `js/*.js` → exit `0`
-- `node --test scripts/test-core.mjs` → `6/6 pass`
+- `node --test scripts/test-core.mjs` → `7/7 pass`
 - Mọi file `.js`, `.css`, `.py`, `.mjs` đều `≤ 200 LOC`
 - `git status --porcelain` không chứa `materials/` hoặc `*.pdf`

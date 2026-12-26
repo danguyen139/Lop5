@@ -34,7 +34,7 @@
 ## Dữ liệu & Script kiểm tra (`data/`, `scripts/`)
 
 - [data/subjects.json](../data/subjects.json) — Danh mục 5 môn (`lich-su-dia-li` sẵn sàng, 4 môn sắp có).
-- `data/lich-su-dia-li/` — `lessons.json` (6 bài), `mindmaps.json` (6 sơ đồ), `questions.json` (106 câu: 64 MCQ, 24 Fill, 18 Essay).
+- `data/lich-su-dia-li/` — `lessons.json` (6 bài), `mindmaps.json` (6 sơ đồ), `questions.json` (124 câu: 80 MCQ, 26 Fill, 18 Essay).
 - [data/source/lich-su-dia-li-5-hk1.md](../data/source/lich-su-dia-li-5-hk1.md) — Bản trích xuất kiểm chứng 27 trang SGK 2026.
 - [scripts/render-sgk-pages.py](../scripts/render-sgk-pages.py) — Render 27 trang PDF ở `220 DPI` vào `materials/pages/`.
 - [scripts/validate-data.py](../scripts/validate-data.py) — Kiểm tra schema, số câu tối thiểu, `sgkRef` theo từng bài và danh sách cụm từ cũ trước 2026.

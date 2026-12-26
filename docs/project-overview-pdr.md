@@ -20,9 +20,9 @@
 ## Quy tắc nghiệp vụ đã khoá
 
 1. **Mindmap tương tác:** Cây ngang trên PC & iPad Air M2 ngang, tự chuyển sang cây dọc trên iPad dọc & điện thoại; có nút Mở rộng/Thu gọn và chế độ **Che từ khóa ôn nhanh** (chạm để mở/ẩn).
-2. **Trắc nghiệm (MCQ):** 64 câu (10–12 câu/bài). Chọn đáp án (đúng hoặc sai) sẽ hiện ngay đáp án đúng và giải thích ngắn kèm `sgkRef`; cho phép làm lại.
+2. **Trắc nghiệm (MCQ):** 80 câu (13–14 câu/bài). Chọn đáp án (đúng hoặc sai) sẽ hiện ngay đáp án đúng và giải thích ngắn kèm `sgkRef`; cho phép làm lại.
 3. **Tự luận kết hợp:**
-   - *Điền khuyết ngắn (`fill`, 24 câu):* Chuẩn hoá 2 tầng không dùng Levenshtein. Gõ thiếu dấu tiếng Việt (với đáp án > 3 kí tự và không bật `strictDiacritics`) sẽ hiện nhắc nhở màu hổ phách cho gõ lại (**chưa tính sai**).
+   - *Điền khuyết ngắn (`fill`, 26 câu):* Chuẩn hoá 2 tầng không dùng Levenshtein. Gõ thiếu dấu tiếng Việt (với đáp án > 3 kí tự và không bật `strictDiacritics`) sẽ hiện nhắc nhở màu hổ phách cho gõ lại (**chưa tính sai**).
    - *Tự luận trình bày (`essay`, 18 câu):* Ô gõ không bắt buộc (hỗ trợ trả lời miệng/viết giấy). Bấm xem đáp án mẫu & checklist ý chính **chưa ghi nhận điểm**; chỉ khi bấm *Đúng / Đủ ý* hoặc *Chưa đúng / Cần ôn lại* mới cập nhật thống kê.
 4. **Thống kê Mastery (`lop5:v1:progress`):** Chỉ lưu trạng thái mới nhất cho từng câu hỏi (`Đúng + Sai = Đã học ≤ Tổng số câu`). Tỷ lệ hiển thị `—` khi chưa học câu nào. Hỗ trợ Reset theo môn (có `<dialog>` xác nhận) và Xuất/Nhập JSON sao lưu.
 
