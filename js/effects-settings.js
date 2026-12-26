@@ -6,8 +6,8 @@
 export const EFFECTS_KEY = 'lop5:v1:effects';
 
 export const EFFECT_MODES = [
-  { id: 'snow', label: 'Tuyết rơi', icon: 'snowflake' },
-  { id: 'petal', label: 'Hoa đào rơi', icon: 'flower' },
+  { id: 'snow', label: 'Tuyết rơi và mèo', icon: 'snowflake' },
+  { id: 'petal', label: 'Hoa đào rơi và mèo', icon: 'flower' },
   { id: 'off', label: 'Tắt', icon: 'ban' },
 ];
 

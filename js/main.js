@@ -13,6 +13,7 @@ import { renderStatsBar } from './stats-bar-view.js';
 import { openResetDialog, openBackupDialog } from './backup-modal-view.js';
 import { initAmbientEffect, setAmbientScene } from './ambient-effect.js';
 import { initAnswerEffects } from './answer-effects.js';
+import { initCatsEffect, setCatsStudying } from './cats-effect.js';
 import { createIcon, el } from './ui-helpers.js';
 
 const headerSlot = document.getElementById('app-header');
@@ -37,6 +38,7 @@ const TABS = [
 function showHome() {
   state.bundle = null;
   setAmbientScene('home');
+  setCatsStudying(false);
   renderHeader(headerSlot, { bundle: null });
   renderHome(mainSlot, { subjects: state.subjects, progress: state.progress, onOpenSubject: openSubject });
 }
@@ -56,6 +58,7 @@ async function openSubject(subj) {
 
 function renderWorkspace() {
   setAmbientScene('study');
+  setCatsStudying(true);
   renderHeader(headerSlot, { bundle: state.bundle, onBackHome: showHome });
   const statsContainer = el('div');
   const tablist = el('div', { className: 'tablist', role: 'tablist', 'aria-label': 'Chế độ học' });
@@ -169,5 +172,6 @@ async function init() {
 }
 
 initAmbientEffect();
+initCatsEffect();
 initAnswerEffects();
 init();

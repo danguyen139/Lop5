@@ -1,0 +1,57 @@
+@layer components {
+  .cat-layer {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    block-size: 0;
+    z-index: 15;
+    pointer-events: none;
+  }
+
+  /* Room to scroll the last buttons clear of the cats; wider screens rest them beside the card. */
+  @media (max-width: 1099px) { .has-cats .app-main { padding-block-end: 5.5rem; } }
+
+  .cat {
+    --cat-size: 66px;
+    position: absolute;
+    inset-block-end: env(safe-area-inset-bottom);
+    inset-inline-start: 0;
+    inline-size: var(--cat-size);
+  }
+
+  @media (min-width: 640px) { .cat { --cat-size: 92px; } }
+
+  .cat--orange { --cat-coat: #FBA94C; --cat-shade: #D97706; --cat-belly: #FFF4E0; }
+  .cat--gray { --cat-coat: #A3AFC2; --cat-shade: #64748B; --cat-belly: #F8FAFC; }
+  .cat--cream { --cat-coat: #F6DDBB; --cat-shade: #A9744F; --cat-belly: #FFFFFF; }
+
+  .is-facing-left { transform: scaleX(-1); }
+  /* Un-mirror the letters so a left-facing nap still reads "z". */
+  .is-facing-left .cat-zzz path { transform: scaleX(-1); transform-box: fill-box; transform-origin: center; }
+
+  .cat-art { inline-size: 100%; block-size: auto; overflow: visible; }
+  .cat-heart { position: absolute; inset-block-start: -14px; inset-inline-start: calc(50% - 11px); inline-size: 22px; block-size: 22px; }
+
+  .cat-leg, .cat-tail, .cat-paw, .cat-eyes, .cat-breathe, .cat-yarn { transform-box: fill-box; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .cat-leg { transform-origin: 50% 10%; animation: cat-step 620ms ease-in-out infinite alternate; }
+    .cat-leg--b { animation-direction: alternate-reverse; }
+    .cat-tail { transform-origin: 100% 100%; animation: cat-tail 1400ms ease-in-out infinite alternate; }
+    .cat-tail--sit { transform-origin: 0% 100%; }
+    .cat-eyes { transform-origin: center; animation: cat-blink 4200ms linear infinite; }
+    .cat-breathe { transform-origin: 50% 100%; animation: cat-breathe 1900ms ease-in-out infinite alternate; }
+    .cat-zzz { animation: cat-zzz 2600ms ease-in-out infinite; }
+    .cat-paw { transform-origin: 50% 100%; animation: cat-paw 520ms ease-in-out infinite alternate; }
+    .cat-paw--b { animation-direction: alternate-reverse; }
+    .cat-yarn { transform-origin: center; animation: cat-yarn 1040ms ease-in-out infinite alternate; }
+  }
+
+  @keyframes cat-step { from { transform: rotate(-20deg); } to { transform: rotate(20deg); } }
+  @keyframes cat-tail { from { transform: rotate(-7deg); } to { transform: rotate(9deg); } }
+  @keyframes cat-blink { 0%, 95%, 100% { transform: scaleY(1); } 97.5% { transform: scaleY(0.1); } }
+  @keyframes cat-breathe { from { transform: scaleY(1); } to { transform: scaleY(1.05); } }
+  @keyframes cat-zzz { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-8px); } }
+  @keyframes cat-paw { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+  @keyframes cat-yarn { from { transform: translate(-9px, 3px) rotate(-60deg); } to { transform: translate(9px, -3px) rotate(60deg); } }
+}

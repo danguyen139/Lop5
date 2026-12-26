@@ -16,6 +16,7 @@
 - [css/mindmap.css](../css/mindmap.css) — Cây Mindmap HTML/CSS thuần ngang/dọc, lesson pills (tự wrap `≥ 1024px`), nút **Che từ khóa**.
 - [css/quiz.css](../css/quiz.css) — Thẻ Trắc nghiệm, input Điền khuyết, textarea Tự luận, rubric checklist, native `<dialog>`.
 - [css/effects.css](../css/effects.css) — Lớp canvas hiệu ứng, nút đổi hiệu ứng, thông báo chuỗi câu đúng.
+- [css/cats.css](../css/cats.css) — Màu lông, kích thước và chuyển động của mèo.
 
 ## Logic JavaScript (`js/`)
 
@@ -34,6 +35,8 @@
 - [js/effects-settings.js](../js/effects-settings.js) — Lựa chọn hiệu ứng (`lop5:v1:effects`, tách khỏi tiến độ) và kiểm tra `prefers-reduced-motion`.
 - [js/particle-sprites.js](../js/particle-sprites.js) — Vẽ sẵn hình tuyết, cánh hoa, sao, giấy và chỉnh cỡ canvas.
 - [js/ambient-effect.js](../js/ambient-effect.js) — Nền tuyết / hoa đào rơi.
+- [js/cat-sprites.js](../js/cat-sprites.js) — Hình SVG các tư thế mèo (đi, ngồi, ngủ, chơi).
+- [js/cats-effect.js](../js/cats-effect.js) — Mèo đi lại, nghỉ, phản ứng khi con chạm vào.
 - [js/confetti-effect.js](../js/confetti-effect.js) — Pháo giấy khi trả lời đúng.
 - [js/answer-effects.js](../js/answer-effects.js) — Phản hồi chuyển động đúng/sai, chuỗi câu đúng, chuyển câu.
 
