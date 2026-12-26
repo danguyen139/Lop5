@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "lsdl5-b01-mcq-01",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Việt Nam nằm ở khu vực và châu lục nào?",
+    "options": ["Đông Nam Á, châu Á", "Nam Á, châu Á", "Đông Á, châu Á", "Đông Âu, châu Âu"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 5",
+    "explanation": "SGK trang 5 nêu rõ: Việt Nam nằm ở khu vực Đông Nam Á, thuộc châu Á."
+  },
+  {
+    "id": "lsdl5-b01-mcq-02",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Trên đất liền, nước ta có chung đường biên giới với ba quốc gia nào?",
+    "options": ["Trung Quốc, Lào, Thái Lan", "Trung Quốc, Lào, Cam-pu-chia", "Lào, Cam-pu-chia, Mi-an-ma", "Trung Quốc, Thái Lan, Cam-pu-chia"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 5",
+    "explanation": "Trên đất liền, Việt Nam giáp Trung Quốc, Lào và Cam-pu-chia (Cambodia)."
+  },
+  {
+    "id": "lsdl5-b01-mcq-03",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Cột cờ Lũng Cú hiện thuộc tỉnh nào theo bản SGK năm 2026?",
+    "options": ["Tỉnh Cao Bằng", "Tỉnh Lào Cai", "Tỉnh Tuyên Quang", "Tỉnh Lạng Sơn"],
+    "answerIndex": 2,
+    "sgkRef": "Trang 5",
+    "explanation": "Chú thích Hình 1 SGK trang 5 ghi rõ: Cột cờ Lũng Cú thuộc tỉnh Tuyên Quang."
+  },
+  {
+    "id": "lsdl5-b01-mcq-04",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Tính đến năm 2025, Việt Nam có tất cả bao nhiêu đơn vị hành chính cấp tỉnh?",
+    "options": ["32 đơn vị", "34 đơn vị", "36 đơn vị", "38 đơn vị"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 7",
+    "explanation": "Theo SGK trang 7, tính đến năm 2025 Việt Nam có 34 đơn vị hành chính cấp tỉnh (6 thành phố và 28 tỉnh)."
+  },
+  {
+    "id": "lsdl5-b01-mcq-05",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Trong 6 thành phố trực thuộc trung ương của Việt Nam năm 2025, nhóm nào liệt kê đúng hoàn toàn?",
+    "options": [
+      "Hà Nội, Hải Phòng, Huế, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ",
+      "Hà Nội, Hải Phòng, Quảng Ninh, Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ",
+      "Hà Nội, Bắc Ninh, Huế, Đà Nẵng, Khánh Hoà, Cần Thơ",
+      "Hà Nội, Hải Phòng, Thanh Hoá, Đà Nẵng, TP. Hồ Chí Minh, Cà Mau"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 7",
+    "explanation": "Sáu thành phố là Hà Nội, Hải Phòng, Huế, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ."
+  },
+  {
+    "id": "lsdl5-b01-mcq-06",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Ảnh hưởng nào sau đây KHÔNG phải do vị trí địa lí mang lại theo Hình 4 SGK?",
+    "options": [
+      "Thiên nhiên mang tính chất nhiệt đới ẩm gió mùa",
+      "Thuận lợi phát triển giao thông vận tải biển",
+      "Có khí hậu băng giá quanh năm",
+      "Thường chịu nhiều thiên tai, đặc biệt là bão"
+    ],
+    "answerIndex": 2,
+    "sgkRef": "Trang 7",
+    "explanation": "Việt Nam mang tính chất nhiệt đới ẩm gió mùa, không có khí hậu băng giá quanh năm."
+  },
+  {
+    "id": "lsdl5-b01-mcq-07",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Quốc kì nước ta có tỉ lệ chiều rộng so với chiều dài như thế nào?",
+    "options": ["Bằng một nửa chiều dài", "Bằng hai phần ba chiều dài", "Bằng ba phần tư chiều dài", "Bằng đúng chiều dài (hình vuông)"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 7",
+    "explanation": "Quốc kì hình chữ nhật, chiều rộng bằng hai phần ba chiều dài, nền đỏ, sao vàng năm cánh ở giữa."
+  },
+  {
+    "id": "lsdl5-b01-mcq-08",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Trên Quốc kì Việt Nam, năm cánh sao vàng tượng trưng cho năm tầng lớp nào?",
+    "options": [
+      "Trí thức, nông dân, công nhân, thương nhân, binh sĩ",
+      "Học sinh, sinh viên, bác sĩ, kĩ sư, bộ đội",
+      "Ngư dân, nông dân, công nhân, thương nhân, nghệ sĩ",
+      "Công nhân, nông dân, thương nhân, học sinh, thanh niên"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 7",
+    "explanation": "Năm cánh sao tượng trưng cho năm tầng lớp: trí thức, nông dân, công nhân, thương nhân, binh sĩ cùng đoàn kết."
+  },
+  {
+    "id": "lsdl5-b01-mcq-09",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Trên Quốc huy Việt Nam, hình ảnh bông lúa vàng và nửa bánh xe răng lần lượt tượng trưng cho điều gì?",
+    "options": [
+      "Ngư nghiệp và du lịch",
+      "Nông nghiệp và công nghiệp",
+      "Lâm nghiệp và thương nghiệp",
+      "Giáo dục và giao thông"
+    ],
+    "answerIndex": 1,
+    "sgkRef": "Trang 8",
+    "explanation": "Bông lúa vàng bao quanh tượng trưng cho nông nghiệp, nửa bánh xe răng tượng trưng cho công nghiệp."
+  },
+  {
+    "id": "lsdl5-b01-mcq-10",
+    "lessonId": "b01",
+    "type": "mcq",
+    "prompt": "Bài hát nào là Quốc ca của nước Cộng hoà xã hội chủ nghĩa Việt Nam?",
+    "options": ["Như có Bác trong ngày đại thắng", "Tiến quân ca", "Hồn tử sĩ", "Đất nước trọn niềm vui"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 8",
+    "explanation": "Quốc ca là nhạc và lời của bài Tiến quân ca do nhạc sĩ Văn Cao sáng tác năm 1944."
+  },
+  {
+    "id": "lsdl5-b01-fill-01",
+    "lessonId": "b01",
+    "type": "fill",
+    "prompt": "Tính đến năm 2025, Việt Nam có bao nhiêu đơn vị hành chính cấp tỉnh?",
+    "acceptedAnswers": ["34", "34 đơn vị", "34 tỉnh thành", "ba mươi tư"],
+    "placeholder": "Ví dụ: 34",
+    "sgkRef": "Trang 7",
+    "explanation": "Việt Nam có 34 đơn vị hành chính cấp tỉnh gồm 6 thành phố và 28 tỉnh."
+  },
+  {
+    "id": "lsdl5-b01-fill-02",
+    "lessonId": "b01",
+    "type": "fill",
+    "prompt": "Cột cờ Lũng Cú nằm ở tỉnh nào?",
+    "acceptedAnswers": ["Tuyên Quang", "tỉnh Tuyên Quang"],
+    "placeholder": "Nhập tên tỉnh...",
+    "sgkRef": "Trang 5",
+    "explanation": "Theo SGK trang 5 (bản 2026), Cột cờ Lũng Cú thuộc tỉnh Tuyên Quang."
+  },
+  {
+    "id": "lsdl5-b01-fill-03",
+    "lessonId": "b01",
+    "type": "fill",
+    "prompt": "Ai là nhạc sĩ sáng tác bài hát Tiến quân ca?",
+    "acceptedAnswers": ["Văn Cao", "nhạc sĩ Văn Cao"],
+    "placeholder": "Nhập tên nhạc sĩ...",
+    "sgkRef": "Trang 8",
+    "explanation": "Nhạc sĩ Văn Cao sáng tác Tiến quân ca vào năm 1944."
+  },
+  {
+    "id": "lsdl5-b01-fill-04",
+    "lessonId": "b01",
+    "type": "fill",
+    "prompt": "Quốc hội khoá I đã chọn bài Tiến quân ca làm Quốc ca vào năm nào?",
+    "acceptedAnswers": ["1946", "năm 1946"],
+    "placeholder": "Nhập năm...",
+    "sgkRef": "Trang 8",
+    "explanation": "Năm 1946, Quốc hội khoá I quyết định chọn Tiến quân ca làm Quốc ca của nước Việt Nam Dân chủ Cộng hoà."
+  },
+  {
+    "id": "lsdl5-b01-essay-01",
+    "lessonId": "b01",
+    "type": "essay",
+    "prompt": "Nêu ảnh hưởng của vị trí địa lí đối với tự nhiên và hoạt động sản xuất ở nước ta.",
+    "modelAnswer": "Vị trí địa lí khiến thiên nhiên nước ta mang tính chất nhiệt đới ẩm gió mùa, thích hợp phát triển cây trồng và vật nuôi vùng nhiệt đới; thuận lợi phát triển giao thông vận tải biển và xuất nhập khẩu; tuy nhiên nước ta cũng phải chịu nhiều thiên tai, đặc biệt là bão.",
+    "rubricPoints": [
+      { "text": "Thiên nhiên mang tính chất nhiệt đới ẩm gió mùa", "keywords": ["nhiệt đới", "gió mùa"] },
+      { "text": "Thích hợp phát triển cây trồng, vật nuôi nhiệt đới", "keywords": ["cây trồng", "vật nuôi"] },
+      { "text": "Thuận lợi giao thông vận tải biển, xuất nhập khẩu", "keywords": ["vận tải biển", "giao thông", "xuất khẩu", "nhập khẩu"] },
+      { "text": "Nhiều thiên tai, đặc biệt là bão", "keywords": ["thiên tai", "bão"] }
+    ],
+    "sgkRef": "Trang 7",
+    "explanation": "Dựa theo sơ đồ Hình 4 trong SGK trang 7."
+  },
+  {
+    "id": "lsdl5-b01-essay-02",
+    "lessonId": "b01",
+    "type": "essay",
+    "prompt": "Em hãy mô tả hình dạng phần đất liền và kể tên 6 thành phố trực thuộc trung ương của nước ta năm 2025.",
+    "modelAnswer": "Phần đất liền nước ta có dạng hình chữ S, hẹp ngang và trải dài theo chiều bắc – nam. Sáu thành phố trực thuộc trung ương năm 2025 gồm: Hà Nội (Thủ đô), Hải Phòng, Huế, Đà Nẵng, Thành phố Hồ Chí Minh và Cần Thơ.",
+    "rubricPoints": [
+      { "text": "Đất liền có dạng hình chữ S, hẹp ngang, trải dài bắc – nam", "keywords": ["chữ S", "hẹp ngang", "trải dài"] },
+      { "text": "Kể đủ các thành phố: Hà Nội, Hải Phòng, Huế", "keywords": ["Hà Nội", "Hải Phòng", "Huế"] },
+      { "text": "Kể đủ các thành phố: Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ", "keywords": ["Đà Nẵng", "Hồ Chí Minh", "Cần Thơ"] }
+    ],
+    "sgkRef": "Trang 7",
+    "explanation": "Gồm vùng đất, vùng biển, vùng trời; 6 thành phố và 28 tỉnh (tổng 34 đơn vị)."
+  },
+  {
+    "id": "lsdl5-b01-essay-03",
+    "lessonId": "b01",
+    "type": "essay",
+    "prompt": "Trình bày đặc điểm và ý nghĩa của Quốc kì nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+    "modelAnswer": "Quốc kì hình chữ nhật, chiều rộng bằng hai phần ba chiều dài, nền đỏ, ở giữa có ngôi sao vàng năm cánh. Nền đỏ tượng trưng cho cách mạng, màu vàng tượng trưng cho dân tộc Việt Nam. Năm cánh sao tượng trưng cho năm tầng lớp (trí thức, nông dân, công nhân, thương nhân, binh sĩ) cùng đoàn kết. Quốc kì thể hiện sự thống nhất, độc lập, tự chủ và hoà bình.",
+    "rubricPoints": [
+      { "text": "Hình chữ nhật, rộng = 2/3 dài, nền đỏ, sao vàng 5 cánh", "keywords": ["chữ nhật", "hai phần ba", "nền đỏ", "sao vàng"] },
+      { "text": "Nền đỏ tượng trưng cách mạng; màu vàng tượng trưng dân tộc", "keywords": ["cách mạng", "dân tộc"] },
+      { "text": "Năm cánh sao: trí thức, nông dân, công nhân, thương nhân, binh sĩ", "keywords": ["trí thức", "nông dân", "công nhân", "thương nhân", "binh sĩ"] }
+    ],
+    "sgkRef": "Trang 7–8",
+    "explanation": "Xem mục 3a Quốc kì SGK trang 7 và đầu trang 8."
+  },
+  {
+    "id": "lsdl5-b03-mcq-01",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Vùng biển Việt Nam là một phần của biển nào?",
+    "options": ["Biển Đông", "Biển Đen", "Biển Đỏ", "Biển Hoa Đông"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 16",
+    "explanation": "Vùng biển Việt Nam là một phần của Biển Đông với hàng nghìn đảo lớn, nhỏ."
+  },
+  {
+    "id": "lsdl5-b03-mcq-02",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Hai quần đảo lớn nhất của nước ta lần lượt thuộc địa phương nào?",
+    "options": [
+      "Hoàng Sa (TP. Đà Nẵng) và Trường Sa (tỉnh Khánh Hoà)",
+      "Hoàng Sa (TP. Huế) và Trường Sa (tỉnh Lâm Đồng)",
+      "Hoàng Sa (tỉnh Quảng Ngãi) và Trường Sa (TP. Đà Nẵng)",
+      "Hoàng Sa (tỉnh Khánh Hoà) và Trường Sa (tỉnh Cà Mau)"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 16",
+    "explanation": "Quần đảo Hoàng Sa thuộc thành phố Đà Nẵng; quần đảo Trường Sa thuộc tỉnh Khánh Hoà."
+  },
+  {
+    "id": "lsdl5-b03-mcq-03",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Theo SGK bản 2026, đảo Côn Sơn hiện thuộc địa phương nào?",
+    "options": ["Tỉnh Đồng Nai", "Thành phố Hồ Chí Minh", "Tỉnh Tây Ninh", "Tỉnh Cà Mau"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 16",
+    "explanation": "SGK trang 16 ghi rõ: đảo Côn Sơn (Thành phố Hồ Chí Minh)."
+  },
+  {
+    "id": "lsdl5-b03-mcq-04",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Theo SGK bản 2026, đảo Phú Quốc hiện thuộc tỉnh nào?",
+    "options": ["Tỉnh An Giang", "Thành phố Cần Thơ", "Tỉnh Cà Mau", "Tỉnh Đồng Tháp"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 16",
+    "explanation": "SGK trang 16 và Hình 4 trang 17 ghi rõ: đảo Phú Quốc thuộc tỉnh An Giang."
+  },
+  {
+    "id": "lsdl5-b03-mcq-05",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Vịnh Hạ Long thuộc tỉnh nào và có khoảng bao nhiêu hòn đảo lớn, nhỏ?",
+    "options": [
+      "Tỉnh Quảng Ninh, gần 2 000 hòn đảo",
+      "Thành phố Hải Phòng, khoảng 500 hòn đảo",
+      "Tỉnh Quảng Ninh, khoảng 300 hòn đảo",
+      "Tỉnh Quảng Ngãi, gần 2 000 hòn đảo"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 17",
+    "explanation": "Vịnh Hạ Long (tỉnh Quảng Ninh) có gần 2 000 hòn đảo lớn, nhỏ và được UNESCO ghi danh là Di sản thiên nhiên thế giới."
+  },
+  {
+    "id": "lsdl5-b03-mcq-06",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Vào thế kỉ XVII, các chúa Nguyễn đã lập ra hai đội nào để hoạt động ở Hoàng Sa và Trường Sa?",
+    "options": ["Đội Hoàng Sa và đội Bắc Hải", "Đội Trường Sa và đội Đông Hải", "Đội Lý Sơn và đội Nam Hải", "Đội Côn Sơn và đội Phú Quốc"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 17",
+    "explanation": "Thế kỉ XVII, các chúa Nguyễn cho lập đội Hoàng Sa và sau đó là đội Bắc Hải."
+  },
+  {
+    "id": "lsdl5-b03-mcq-07",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Đội Hoàng Sa gồm bao nhiêu người từ xã An Vĩnh (nay thuộc đặc khu Lý Sơn, tỉnh Quảng Ngãi)?",
+    "options": ["50 người", "70 người", "100 người", "120 người"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 18",
+    "explanation": "Chúa Nguyễn Phúc Nguyên lập đội Hoàng Sa gồm 70 người từ xã An Vĩnh, đi từ tháng 3 đến tháng 8 hằng năm."
+  },
+  {
+    "id": "lsdl5-b03-mcq-08",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Lễ hội nào được người dân đảo Lý Sơn tổ chức để cầu bình an và tri ân những người đi làm nhiệm vụ ở Hoàng Sa?",
+    "options": ["Lễ hội Cầu ngư", "Lễ Khao lề thế lính Hoàng Sa", "Lễ hội Gióng", "Lễ hội Đền Hùng"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 18",
+    "explanation": "Người dân đảo Lý Sơn tổ chức lễ Khao lề thế lính Hoàng Sa để cầu bình an và tri ân."
+  },
+  {
+    "id": "lsdl5-b03-mcq-09",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Năm 1836, vua Minh Mạng cử ai chỉ huy đội binh thuyền mang 10 bài gỗ ra đo đạc, lưu dấu ở Hoàng Sa?",
+    "options": ["Nguyễn Phúc Nguyên", "Phạm Hữu Nhật", "Lê Cảnh Huy", "Trần Khánh Dư"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 18",
+    "explanation": "Tư liệu SGK trang 18 ghi rõ: năm 1836, vua Minh Mạng cử Phạm Hữu Nhật mang 10 bài gỗ (cột mốc) ra Hoàng Sa."
+  },
+  {
+    "id": "lsdl5-b03-mcq-10",
+    "lessonId": "b03",
+    "type": "mcq",
+    "prompt": "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam tham gia Công ước của Liên hợp quốc về Luật Biển (UNCLOS) năm nào?",
+    "options": ["1975", "1982", "1986", "1995"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 19",
+    "explanation": "SGK trang 19 nêu Việt Nam tham gia Công ước của Liên hợp quốc về Luật Biển (UNCLOS) năm 1982."
+  },
+  {
+    "id": "lsdl5-b03-fill-01",
+    "lessonId": "b03",
+    "type": "fill",
+    "prompt": "Vùng biển nước ta là một phần của biển nào?",
+    "acceptedAnswers": ["Biển Đông"],
+    "placeholder": "Nhập tên biển...",
+    "sgkRef": "Trang 16",
+    "explanation": "Vùng biển Việt Nam thuộc Biển Đông."
+  },
+  {
+    "id": "lsdl5-b03-fill-02",
+    "lessonId": "b03",
+    "type": "fill",
+    "prompt": "Theo SGK bản 2026, đảo Phú Quốc thuộc tỉnh nào?",
+    "acceptedAnswers": ["An Giang", "tỉnh An Giang"],
+    "placeholder": "Nhập tên tỉnh...",
+    "sgkRef": "Trang 16",
+    "explanation": "Đảo Phú Quốc hiện thuộc tỉnh An Giang (SGK trang 16–17)."
+  },
+  {
+    "id": "lsdl5-b03-fill-03",
+    "lessonId": "b03",
+    "type": "fill",
+    "prompt": "Năm 1836, vua Minh Mạng cử ai chỉ huy đội binh thuyền ra quần đảo Hoàng Sa?",
+    "acceptedAnswers": ["Phạm Hữu Nhật"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 18",
+    "explanation": "Vua Minh Mạng cử Phạm Hữu Nhật mang theo 10 bài gỗ ra đo đạc, lưu dấu."
+  },
+  {
+    "id": "lsdl5-b03-fill-04",
+    "lessonId": "b03",
+    "type": "fill",
+    "prompt": "Công ước Liên hợp quốc về Luật Biển (UNCLOS) mà Việt Nam tham gia được kí năm nào?",
+    "acceptedAnswers": ["1982", "năm 1982"],
+    "placeholder": "Nhập năm...",
+    "sgkRef": "Trang 19",
+    "explanation": "UNCLOS được thông qua năm 1982."
+  },
+  {
+    "id": "lsdl5-b03-essay-01",
+    "lessonId": "b03",
+    "type": "essay",
+    "prompt": "Kể tên ít nhất 4 đảo tiêu biểu và 2 quần đảo lớn nhất của nước ta kèm tên tỉnh/thành phố theo SGK 2026.",
+    "modelAnswer": "Các đảo tiêu biểu gồm: Bạch Long Vĩ và Cát Bà (TP. Hải Phòng), Cồn Cỏ (tỉnh Quảng Trị), Lý Sơn (tỉnh Quảng Ngãi), Côn Sơn (TP. Hồ Chí Minh), Phú Quốc (tỉnh An Giang). Hai quần đảo lớn nhất là Hoàng Sa (TP. Đà Nẵng) và Trường Sa (tỉnh Khánh Hoà).",
+    "rubricPoints": [
+      { "text": "Nêu được các đảo phía Bắc/Trung (Bạch Long Vĩ, Cát Bà, Cồn Cỏ, Lý Sơn)", "keywords": ["Bạch Long Vĩ", "Cát Bà", "Cồn Cỏ", "Lý Sơn"] },
+      { "text": "Nêu được Côn Sơn (TP. Hồ Chí Minh) hoặc Phú Quốc (tỉnh An Giang)", "keywords": ["Côn Sơn", "Phú Quốc", "An Giang"] },
+      { "text": "Quần đảo Hoàng Sa thuộc TP. Đà Nẵng", "keywords": ["Hoàng Sa", "Đà Nẵng"] },
+      { "text": "Quần đảo Trường Sa thuộc tỉnh Khánh Hoà", "keywords": ["Trường Sa", "Khánh Hoà", "Khánh Hòa"] }
+    ],
+    "sgkRef": "Trang 16",
+    "explanation": "Cập nhật đầy đủ đơn vị hành chính theo SGK trang 16."
+  },
+  {
+    "id": "lsdl5-b03-essay-02",
+    "lessonId": "b03",
+    "type": "essay",
+    "prompt": "Tóm tắt hoạt động của đội Hoàng Sa dưới thời các chúa Nguyễn và ý nghĩa lễ Khao lề thế lính Hoàng Sa.",
+    "modelAnswer": "Chúa Nguyễn Phúc Nguyên lập đội Hoàng Sa gồm 70 người từ xã An Vĩnh (đặc khu Lý Sơn, tỉnh Quảng Ngãi). Hằng năm từ tháng 3 đến tháng 8, họ mang lương thực đủ 6 tháng, chèo thuyền nhỏ ra khai thác, thu lượm sản vật ở Hoàng Sa. Lễ Khao lề thế lính Hoàng Sa được tổ chức để cầu bình an và tri ân những người đi làm nhiệm vụ.",
+    "rubricPoints": [
+      { "text": "Chúa Nguyễn Phúc Nguyên lập đội gồm 70 người từ xã An Vĩnh", "keywords": ["Nguyễn Phúc Nguyên", "70", "An Vĩnh", "Lý Sơn"] },
+      { "text": "Đi từ tháng 3 đến tháng 8, mang lương thực 6 tháng", "keywords": ["tháng 3", "tháng 8", "sáu tháng"] },
+      { "text": "Lễ Khao lề thế lính nhằm cầu bình an và tri ân", "keywords": ["Khao lề", "bình an", "tri ân"] }
+    ],
+    "sgkRef": "Trang 18",
+    "explanation": "Dựa theo câu chuyện lịch sử Đội Hoàng Sa SGK trang 18."
+  },
+  {
+    "id": "lsdl5-b03-essay-03",
+    "lessonId": "b03",
+    "type": "essay",
+    "prompt": "Nêu các hoạt động chính của Việt Nam ở Biển Đông qua 4 thời kì lịch sử đã học.",
+    "modelAnswer": "Thời các chúa Nguyễn: lập đội Hoàng Sa và đội Bắc Hải. Triều Nguyễn: vẽ Đại Nam nhất thống toàn đồ, cử Phạm Hữu Nhật mang 10 bài gỗ ra đo đạc (1836). Thời Pháp thuộc: lập đơn vị hành chính, dựng bia (1938). Nhà nước CHXHCN Việt Nam: lập đơn vị hành chính, ban hành pháp luật, tham gia UNCLOS 1982, phát triển kinh tế biển gắn với quốc phòng.",
+    "rubricPoints": [
+      { "text": "Các chúa Nguyễn: lập đội Hoàng Sa, đội Bắc Hải", "keywords": ["Hoàng Sa", "Bắc Hải"] },
+      { "text": "Triều Nguyễn: Đại Nam nhất thống toàn đồ hoặc Phạm Hữu Nhật", "keywords": ["Minh Mạng", "Phạm Hữu Nhật", "toàn đồ", "1836"] },
+      { "text": "Pháp thuộc: dựng bia năm 1938 / lập đơn vị hành chính", "keywords": ["1938", "Pháp", "bia"] },
+      { "text": "CHXHCN Việt Nam: UNCLOS 1982 và kinh tế biển gắn quốc phòng", "keywords": ["UNCLOS", "1982", "kinh tế biển"] }
+    ],
+    "sgkRef": "Trang 17–19",
+    "explanation": "Tóm tắt theo bảng Luyện tập 1 SGK trang 19."
+  },
+  {
+    "id": "lsdl5-b05-mcq-01",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Nhà nước Văn Lang ra đời vào khoảng thời gian nào?",
+    "options": ["Thế kỉ VII TCN", "Năm 208 TCN", "Năm 1009", "Năm 1226"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 25",
+    "explanation": "Khoảng thế kỉ VII trước Công nguyên (TCN), Nhà nước Văn Lang đã ra đời ở lưu vực các dòng sông Bắc Bộ và Bắc Trung Bộ."
+  },
+  {
+    "id": "lsdl5-b05-mcq-02",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Bằng chứng khảo cổ học của Nhà nước Văn Lang thuộc nền văn hoá nào?",
+    "options": ["Văn hoá Đông Sơn", "Văn hoá Óc Eo", "Văn hoá Sa Huỳnh", "Văn hoá Thăng Long"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 25",
+    "explanation": "Các hiện vật như lưỡi cày, rìu đồng, đồ gốm, trống đồng thuộc nền văn hoá Đông Sơn."
+  },
+  {
+    "id": "lsdl5-b05-mcq-03",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Nhà nước Văn Lang được chia thành bao nhiêu bộ và đặt kinh đô ở đâu?",
+    "options": ["15 bộ, kinh đô Phong Châu (Phú Thọ)", "12 bộ, kinh đô Cổ Loa (Hà Nội)", "15 bộ, kinh đô Hoa Lư (Ninh Bình)", "18 bộ, kinh đô Thăng Long (Hà Nội)"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 26",
+    "explanation": "Văn Lang chia thành 15 bộ, đứng đầu là Hùng Vương (18 đời vua), kinh đô đặt ở Phong Châu (tỉnh Phú Thọ)."
+  },
+  {
+    "id": "lsdl5-b05-mcq-04",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Ai là người lập ra Nhà nước Âu Lạc năm 208 TCN?",
+    "options": ["Lý Công Uẩn", "Thục Phán (An Dương Vương)", "Lê Lợi", "Trần Cảnh"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 26",
+    "explanation": "Năm 208 TCN, Thục Phán lên làm vua, xưng là An Dương Vương, lập Nhà nước Âu Lạc."
+  },
+  {
+    "id": "lsdl5-b05-mcq-05",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Kinh đô Cổ Loa của Nhà nước Âu Lạc nay thuộc địa phương nào theo SGK 2026?",
+    "options": ["Xã Đông Anh, thành phố Hà Nội", "Phường Từ Sơn, tỉnh Bắc Ninh", "Xã Gia Lâm, thành phố Hà Nội", "Tỉnh Phú Thọ"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 26",
+    "explanation": "SGK trang 26 ghi rõ: Cổ Loa nay thuộc xã Đông Anh, thành phố Hà Nội."
+  },
+  {
+    "id": "lsdl5-b05-mcq-06",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Nghề chính của cư dân Văn Lang và Âu Lạc là gì?",
+    "options": ["Buôn bán đường biển", "Làm ruộng", "Khai thác khoáng sản", "Đánh bắt cá voi"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 26",
+    "explanation": "Nghề chính là làm ruộng (trồng lúa, khoai, đỗ, cây ăn quả...); ngoài ra còn trồng dâu nuôi tằm, đúc đồng, làm gốm."
+  },
+  {
+    "id": "lsdl5-b05-mcq-07",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Truyền thuyết Sơn Tinh, Thuỷ Tinh phản ánh điều gì trong đời sống cư dân Văn Lang?",
+    "options": ["Cuộc sống săn bắt hái lượm", "Công cuộc trị thuỷ, chống lũ lụt bảo vệ mùa màng", "Kỹ thuật đóng thuyền vượt biển", "Cuộc thi dệt vải lụa"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 27",
+    "explanation": "Hằng năm Thuỷ Tinh dâng nước lũ đánh Sơn Tinh nhưng đều thua, phản ánh tinh thần trị thuỷ, chống lũ lụt."
+  },
+  {
+    "id": "lsdl5-b05-mcq-08",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Cuối thế kỉ III TCN, người Việt đã tôn ai lên làm tướng đánh bại quân Tần xâm lược?",
+    "options": ["Thục Phán", "Hùng Vương thứ 18", "Trọng Thuỷ", "Lý Thường Kiệt"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 27",
+    "explanation": "Người Việt tôn Thục Phán lên làm tướng lãnh đạo kháng chiến buộc quân Tần phải rút về nước."
+  },
+  {
+    "id": "lsdl5-b05-mcq-09",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Trong Sự tích nỏ thần, An Dương Vương được ai giúp xây thành Cổ Loa và cho móng vuốt làm nỏ thần?",
+    "options": ["Sơn Tinh", "Thần Kim Quy", "Thánh Gióng", "Lạc Long Quân"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 28",
+    "explanation": "Nhờ thần Kim Quy giúp xây thành và ban móng vuốt làm nỏ thần, An Dương Vương đánh bại Triệu Đà lần đầu."
+  },
+  {
+    "id": "lsdl5-b05-mcq-10",
+    "lessonId": "b05",
+    "type": "mcq",
+    "prompt": "Vì sao An Dương Vương thất bại trước cuộc xâm lược của Triệu Đà?",
+    "options": ["Thiếu lương thực dự trữ", "Bị Trọng Thuỷ đánh cắp nỏ thần và ỷ thế không phòng bị", "Thành Cổ Loa bị sập do động đất", "Quân lính không biết bắn nỏ"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 28",
+    "explanation": "Trọng Thuỷ lấy lòng tin Mỵ Châu rồi đánh cắp nỏ thần; An Dương Vương ỷ thế nỏ thần, không phòng bị nên thua trận."
+  },
+  {
+    "id": "lsdl5-b05-fill-01",
+    "lessonId": "b05",
+    "type": "fill",
+    "prompt": "Kinh đô của Nhà nước Văn Lang đặt ở đâu (tên kinh đô cổ)?",
+    "acceptedAnswers": ["Phong Châu", "Phong Châu, Phú Thọ", "Phong Châu (tỉnh Phú Thọ)"],
+    "placeholder": "Nhập tên kinh đô...",
+    "sgkRef": "Trang 26",
+    "explanation": "Kinh đô Nhà nước Văn Lang đặt ở Phong Châu (tỉnh Phú Thọ)."
+  },
+  {
+    "id": "lsdl5-b05-fill-02",
+    "lessonId": "b05",
+    "type": "fill",
+    "prompt": "Nhà nước Âu Lạc ra đời vào năm nào trước Công nguyên?",
+    "acceptedAnswers": ["208 TCN", "năm 208 TCN", "208", "208 trước Công nguyên"],
+    "placeholder": "Ví dụ: 208 TCN",
+    "sgkRef": "Trang 26",
+    "explanation": "Năm 208 TCN, Thục Phán (An Dương Vương) lập ra Nhà nước Âu Lạc."
+  },
+  {
+    "id": "lsdl5-b05-fill-03",
+    "lessonId": "b05",
+    "type": "fill",
+    "prompt": "Tên vương hiệu của Thục Phán khi lập ra Nhà nước Âu Lạc là gì?",
+    "acceptedAnswers": ["An Dương Vương", "vua An Dương Vương"],
+    "placeholder": "Nhập tên vua...",
+    "sgkRef": "Trang 26",
+    "explanation": "Thục Phán lên làm vua, xưng là An Dương Vương."
+  },
+  {
+    "id": "lsdl5-b05-fill-04",
+    "lessonId": "b05",
+    "type": "fill",
+    "prompt": "Kinh đô của Nhà nước Âu Lạc được dời xuống nơi nào?",
+    "acceptedAnswers": ["Cổ Loa", "thành Cổ Loa"],
+    "placeholder": "Nhập tên kinh đô...",
+    "sgkRef": "Trang 26",
+    "explanation": "Kinh đô Âu Lạc đặt ở Cổ Loa (nay thuộc xã Đông Anh, TP. Hà Nội)."
+  },
+  {
+    "id": "lsdl5-b05-essay-01",
+    "lessonId": "b05",
+    "type": "essay",
+    "prompt": "So sánh Nhà nước Văn Lang và Nhà nước Âu Lạc về thời gian ra đời, kinh đô và người đứng đầu.",
+    "modelAnswer": "Nhà nước Văn Lang ra đời khoảng thế kỉ VII TCN, kinh đô ở Phong Châu (tỉnh Phú Thọ), người đứng đầu là Hùng Vương (18 đời vua). Nhà nước Âu Lạc ra đời năm 208 TCN, kinh đô ở Cổ Loa (xã Đông Anh, TP. Hà Nội), người đứng đầu là An Dương Vương (Thục Phán).",
+    "rubricPoints": [
+      { "text": "Văn Lang: thế kỉ VII TCN, kinh đô Phong Châu, Hùng Vương", "keywords": ["VII TCN", "Phong Châu", "Hùng Vương"] },
+      { "text": "Âu Lạc: năm 208 TCN, kinh đô Cổ Loa", "keywords": ["208", "Cổ Loa"] },
+      { "text": "Người đứng đầu Âu Lạc là An Dương Vương (Thục Phán)", "keywords": ["An Dương Vương", "Thục Phán"] }
+    ],
+    "sgkRef": "Trang 25–26",
+    "explanation": "Theo bảng Luyện tập 1 SGK trang 28."
+  },
+  {
+    "id": "lsdl5-b05-essay-02",
+    "lessonId": "b05",
+    "type": "essay",
+    "prompt": "Mô tả những nét chính về đời sống kinh tế của cư dân Văn Lang, Âu Lạc.",
+    "modelAnswer": "Nghề chính của cư dân là làm ruộng (trồng lúa, khoai, đỗ, cây ăn quả). Ngoài ra họ biết trồng dâu, nuôi tằm, ươm tơ, dệt vải; biết đúc đồng để chế tạo công cụ lao động, vũ khí và đồ trang sức; biết làm đồ gốm, đan lát và đóng thuyền.",
+    "rubricPoints": [
+      { "text": "Nghề chính là làm ruộng (lúa, khoai, đỗ, cây ăn quả)", "keywords": ["làm ruộng", "lúa"] },
+      { "text": "Trồng dâu, nuôi tằm, ươm tơ, dệt vải", "keywords": ["trồng dâu", "nuôi tằm", "dệt vải"] },
+      { "text": "Đúc đồng làm công cụ, vũ khí, đồ trang sức (và gốm/đan lát/đóng thuyền)", "keywords": ["đúc đồng", "gốm", "đan lát", "đóng thuyền"] }
+    ],
+    "sgkRef": "Trang 26",
+    "explanation": "Xem mục 2 SGK trang 26 và hình 4–6 trang 27."
+  },
+  {
+    "id": "lsdl5-b05-essay-03",
+    "lessonId": "b05",
+    "type": "essay",
+    "prompt": "Bài học rút ra từ câu chuyện Sự tích nỏ thần về công cuộc giữ nước là gì?",
+    "modelAnswer": "Câu chuyện nhắc nhở chúng ta không được chủ quan, ỷ thế vào vũ khí hay lợi thế sẵn có mà mất cảnh giác trước âm mưu của giặc; luôn phải nêu cao tinh thần đoàn kết và phòng bị giữ vững đất nước.",
+    "rubricPoints": [
+      { "text": "Không được chủ quan, ỷ thế mà lơ là phòng bị", "keywords": ["chủ quan", "ỷ thế", "phòng bị", "cảnh giác"] },
+      { "text": "Đề cao tinh thần cảnh giác và trách nhiệm giữ nước", "keywords": ["giữ nước", "đoàn kết", "bảo vệ"] }
+    ],
+    "sgkRef": "Trang 28",
+    "explanation": "Dựa vào kết cục thua trận của An Dương Vương trong Sự tích nỏ thần trang 28."
+  },
+  {
+    "id": "lsdl5-b09-mcq-01",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Triều Lý được thành lập vào năm nào và do ai sáng lập?",
+    "options": ["Năm 1009, Lý Công Uẩn (Lý Thái Tổ)", "Năm 1010, Lý Thường Kiệt", "Năm 1226, Trần Cảnh", "Năm 1428, Lê Lợi"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 40",
+    "explanation": "Năm 1009, vua Lê Long Đĩnh mất, các quan tôn Lý Công Uẩn (Lý Thái Tổ) lên ngôi lập ra Triều Lý."
+  },
+  {
+    "id": "lsdl5-b09-mcq-02",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Năm 1010, vua Lý Thái Tổ đã dời kinh đô từ đâu ra thành Đại La?",
+    "options": ["Phong Châu (Phú Thọ)", "Hoa Lư (tỉnh Ninh Bình)", "Cổ Loa (Hà Nội)", "Lam Sơn (Thanh Hoá)"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 40",
+    "explanation": "Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư (tỉnh Ninh Bình) ra thành Đại La và đổi tên thành Thăng Long."
+  },
+  {
+    "id": "lsdl5-b09-mcq-03",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Quê hương của Lý Công Uẩn (châu Cổ Pháp) nay thuộc địa phương nào theo SGK 2026?",
+    "options": ["Phường Từ Sơn, tỉnh Bắc Ninh", "Xã Gia Lâm, thành phố Hà Nội", "Tỉnh Ninh Bình", "Xã Đông Anh, thành phố Hà Nội"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 41",
+    "explanation": "SGK trang 41 ghi rõ: châu Cổ Pháp nay thuộc phường Từ Sơn, tỉnh Bắc Ninh."
+  },
+  {
+    "id": "lsdl5-b09-mcq-04",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Theo tương truyền, vì sao vua Lý Thái Tổ đặt tên kinh đô mới là Thăng Long?",
+    "options": [
+      "Vì vùng đất có nhiều ngọn núi hình rồng",
+      "Vì khi đoàn thuyền đỗ dưới thành thấy rồng vàng hiện lên",
+      "Vì đây là nơi sinh của vua",
+      "Vì có dòng sông uốn lượn như con rắn"
+    ],
+    "answerIndex": 1,
+    "sgkRef": "Trang 41",
+    "explanation": "Tương truyền lúc thuyền vua đỗ dưới thành Đại La có rồng vàng bay lên nên đặt tên là Thăng Long."
+  },
+  {
+    "id": "lsdl5-b09-mcq-05",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Công trình kiến trúc nào được giới thiệu là tiêu biểu của Triều Lý ở mở đầu Bài 9?",
+    "options": ["Chùa Một Cột (Hà Nội)", "Đền thờ An Dương Vương", "Văn Miếu – Quốc Tử Giám", "Quảng trường Lam Sơn"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 40",
+    "explanation": "Hình 1 mở đầu Bài 9 là Chùa Một Cột (thành phố Hà Nội)."
+  },
+  {
+    "id": "lsdl5-b09-mcq-06",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Trong câu chuyện Nguyên phi Ỷ Lan giúp vua trị nước, bà quê ở làng Thổ Lỗi nay thuộc đâu?",
+    "options": ["Phường Từ Sơn, tỉnh Bắc Ninh", "Xã Gia Lâm, thành phố Hà Nội", "Tỉnh Hưng Yên", "Tỉnh Thanh Hoá"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 42",
+    "explanation": "SGK trang 42 ghi: làng Thổ Lỗi nay thuộc xã Gia Lâm, thành phố Hà Nội."
+  },
+  {
+    "id": "lsdl5-b09-mcq-07",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Tôn giáo nào phát triển thịnh đạt nhất dưới thời Triều Lý?",
+    "options": ["Phật giáo", "Công giáo", "Hồi giáo", "Ấn Độ giáo"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 42",
+    "explanation": "Các vua Lý Thái Tổ, Lý Thái Tông, Lý Nhân Tông đều theo đạo Phật; nhiều nhà sư giữ chức vụ quan trọng."
+  },
+  {
+    "id": "lsdl5-b09-mcq-08",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Từ Đạo Hạnh là nhân vật nổi tiếng dưới Triều Lý trong lĩnh vực nào?",
+    "options": ["Chỉ huy thuỷ chiến", "Thiền sư am tường Phật giáo và nhà thơ nổi tiếng", "Chế tạo nỏ thần", "Tác giả Chiếu dời đô"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 42",
+    "explanation": "Từ Đạo Hạnh đặt nền móng cho Phật giáo mang bản sắc dân tộc và là nhà thơ nổi tiếng."
+  },
+  {
+    "id": "lsdl5-b09-mcq-09",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Chủ trương độc đáo của Lý Thường Kiệt khi chống quân Tống (1075–1077) là gì?",
+    "options": [
+      "Lui vào rừng sâu chờ giặc tự rút",
+      "Ngồi yên đợi giặc không bằng đem quân đánh trước để chặn mũi nhọn của giặc",
+      "Cầu hoà ngay từ đầu",
+      "Chỉ phòng thủ ở Hoa Lư"
+    ],
+    "answerIndex": 1,
+    "sgkRef": "Trang 43",
+    "explanation": "Lý Thường Kiệt chủ động tập kích các căn cứ nhà Tống gần biên giới để giành thế chủ động."
+  },
+  {
+    "id": "lsdl5-b09-mcq-10",
+    "lessonId": "b09",
+    "type": "mcq",
+    "prompt": "Tại phòng tuyến sông Như Nguyệt (1077), bài thơ nào được ngâm vang để khích lệ tinh thần quân sĩ?",
+    "options": ["Bình Ngô sách", "Nam quốc sơn hà", "Lịch sử nước ta", "Tiến quân ca"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 43",
+    "explanation": "Mùa xuân 1077, tương truyền Lý Thường Kiệt cho người ngâm vang bài thơ Nam quốc sơn hà bên bờ sông Như Nguyệt."
+  },
+  {
+    "id": "lsdl5-b09-fill-01",
+    "lessonId": "b09",
+    "type": "fill",
+    "prompt": "Vua Lý Thái Tổ dời đô từ Hoa Lư ra Đại La (Thăng Long) vào năm nào?",
+    "acceptedAnswers": ["1010", "năm 1010"],
+    "placeholder": "Nhập năm...",
+    "sgkRef": "Trang 40",
+    "explanation": "Năm 1010, vua Lý Thái Tổ ban Chiếu dời đô ra Thăng Long."
+  },
+  {
+    "id": "lsdl5-b09-fill-02",
+    "lessonId": "b09",
+    "type": "fill",
+    "prompt": "Tên thật của vua Lý Thái Tổ trước khi lên ngôi là gì?",
+    "acceptedAnswers": ["Lý Công Uẩn"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 40",
+    "explanation": "Lý Công Uẩn được các quan tôn lên làm vua năm 1009, tức Lý Thái Tổ."
+  },
+  {
+    "id": "lsdl5-b09-fill-03",
+    "lessonId": "b09",
+    "type": "fill",
+    "prompt": "Lý Thường Kiệt cho xây dựng phòng tuyến bên bờ bắc con sông nào để chặn quân Tống năm 1076?",
+    "acceptedAnswers": ["Như Nguyệt", "sông Như Nguyệt"],
+    "placeholder": "Nhập tên sông...",
+    "sgkRef": "Trang 43",
+    "explanation": "Phòng tuyến sông Như Nguyệt (tỉnh Bắc Ninh) đã chặn đứng quân Tống do Quách Quỳ chỉ huy."
+  },
+  {
+    "id": "lsdl5-b09-fill-04",
+    "lessonId": "b09",
+    "type": "fill",
+    "prompt": "Ai là vị Tổng chỉ huy cuộc kháng chiến chống quân Tống của Triều Lý (1075–1077)?",
+    "acceptedAnswers": ["Lý Thường Kiệt"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 43",
+    "explanation": "Lý Thường Kiệt lãnh đạo cuộc kháng chiến chống Tống thắng lợi vang dội."
+  },
+  {
+    "id": "lsdl5-b09-essay-01",
+    "lessonId": "b09",
+    "type": "essay",
+    "prompt": "Vì sao vua Lý Thái Tổ chọn Đại La (Thăng Long) làm kinh đô mới? Nêu ý nghĩa của Chiếu dời đô.",
+    "modelAnswer": "Đại La nằm ở giữa khu vực trời đất, thế rồng cuộn hổ ngồi, chính giữa nam bắc đông tây, tiện nghi núi sông sau trước; mặt đất rộng và bằng phẳng, thế đất cao sáng sủa, dân cư không khổ ngập lụt, muôn vật phồn thịnh. Chiếu dời đô thể hiện tầm nhìn sáng suốt của Lý Thái Tổ và mở ra thời kì phát triển mới của đất nước.",
+    "rubricPoints": [
+      { "text": "Vị trí trung tâm, thế rồng cuộn hổ ngồi, tiện núi sông", "keywords": ["ở giữa", "rồng cuộn", "hổ ngồi", "núi sông"] },
+      { "text": "Đất rộng bằng phẳng, cao sáng sủa, muôn vật phồn thịnh", "keywords": ["rộng", "bằng phẳng", "cao", "phồn thịnh"] },
+      { "text": "Ý nghĩa: tầm nhìn sáng suốt, mở ra thời kì phát triển mới", "keywords": ["tầm nhìn", "sáng suốt", "phát triển"] }
+    ],
+    "sgkRef": "Trang 41",
+    "explanation": "Trích ý từ tư liệu Chiếu dời đô SGK trang 41."
+  },
+  {
+    "id": "lsdl5-b09-essay-02",
+    "lessonId": "b09",
+    "type": "essay",
+    "prompt": "Nêu đóng góp của Nguyên phi Ỷ Lan trong việc giúp vua trị nước thời Lý.",
+    "modelAnswer": "Nguyên phi Ỷ Lan là người hiểu biết, ham học hỏi. Bà từng được vua Lý Thánh Tông giao trông coi việc nước khi vua đi đánh giặc. Năm 1076, khi quân Tống xâm lược và vua Lý Nhân Tông còn nhỏ tuổi, bà cùng Lý Thường Kiệt, Lý Đạo Thành bàn kế sách và lãnh đạo nhân dân kháng chiến.",
+    "rubricPoints": [
+      { "text": "Hiểu biết, từng trông coi việc nước khi vua đi đánh giặc", "keywords": ["trông coi", "việc nước", "hiểu biết"] },
+      { "text": "Năm 1076 cùng Lý Thường Kiệt, Lý Đạo Thành lãnh đạo kháng chiến", "keywords": ["1076", "Lý Thường Kiệt", "Lý Đạo Thành", "kháng chiến"] }
+    ],
+    "sgkRef": "Trang 42",
+    "explanation": "Theo câu chuyện Nguyên phi Ỷ Lan giúp vua trị nước SGK trang 42."
+  },
+  {
+    "id": "lsdl5-b09-essay-03",
+    "lessonId": "b09",
+    "type": "essay",
+    "prompt": "Trình bày tóm tắt diễn biến chính và kết quả cuộc kháng chiến chống quân Tống (1075–1077).",
+    "modelAnswer": "Với chủ trương đánh trước chặn mũi nhọn giặc, Lý Thường Kiệt tập kích các căn cứ nhà Tống gần biên giới. Năm 1076, Quách Quỳ dẫn quân Tống tiến đánh nhưng bị chặn lại ở phòng tuyến sông Như Nguyệt (Bắc Ninh). Mùa xuân 1077, quân ta đánh thẳng vào trại giặc kết hợp ngâm bài Nam quốc sơn hà. Quân Tống thua nặng, Lý Thường Kiệt chủ động giảng hoà, Quách Quỳ rút quân về nước.",
+    "rubricPoints": [
+      { "text": "Đánh trước chặn giặc, phá căn cứ nhà Tống gần biên giới", "keywords": ["đánh trước", "chặn", "tập kích", "biên giới"] },
+      { "text": "Xây phòng tuyến sông Như Nguyệt chặn Quách Quỳ (1076)", "keywords": ["Như Nguyệt", "Quách Quỳ", "1076"] },
+      { "text": "Mùa xuân 1077, ngâm Nam quốc sơn hà, giảng hoà, giặc rút quân", "keywords": ["1077", "Nam quốc sơn hà", "giảng hoà", "giảng hòa", "rút quân"] }
+    ],
+    "sgkRef": "Trang 43",
+    "explanation": "Theo câu chuyện Lý Thường Kiệt và cuộc kháng chiến chống Tống trang 43."
+  },
+  {
+    "id": "lsdl5-b10-mcq-01",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Triều Trần được thành lập vào năm nào khi Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh?",
+    "options": ["1009", "1226", "1258", "1428"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 44",
+    "explanation": "Năm 1226, Lý Chiêu Hoàng nhường ngôi cho chồng là Trần Cảnh, lập ra Triều Trần."
+  },
+  {
+    "id": "lsdl5-b10-mcq-02",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Chế độ chính trị đặc trưng của các vua Triều Trần khi nhường ngôi sớm cho con là gì?",
+    "options": ["Chế độ Thái thú", "Chế độ Thượng hoàng", "Chế độ Lạc hầu", "Chế độ Tiết độ sứ"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 44",
+    "explanation": "Các vua Triều Trần thường nhường ngôi sớm cho con và xưng là Thượng hoàng, cùng vua quản lí đất nước."
+  },
+  {
+    "id": "lsdl5-b10-mcq-03",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Theo SGK bản 2026, phủ Thiên Trường (quê của Nguyễn Hiền và nơi Thượng hoàng Trần Nhân Tông lui về) nay thuộc tỉnh nào?",
+    "options": ["Tỉnh Ninh Bình", "Tỉnh Bắc Ninh", "Tỉnh Hưng Yên", "Tỉnh Thanh Hoá"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 45",
+    "explanation": "SGK trang 45–46 ghi rõ: phủ Thiên Trường nay thuộc tỉnh Ninh Bình."
+  },
+  {
+    "id": "lsdl5-b10-mcq-04",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Chính sách tổ chức quân đội của Triều Trần là gì?",
+    "options": ["Ngụ binh ư nông", "Bế quan toả cảng", "Thất trảm sớ", "Bình Ngô sách"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 45",
+    "explanation": "Triều Trần tiếp tục thực hiện chính sách 'ngụ binh ư nông' (gửi lính ở nhà nông)."
+  },
+  {
+    "id": "lsdl5-b10-mcq-05",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Hai gia nô tài giỏi Yết Kiêu và Dã Tượng có sở trường gì?",
+    "options": [
+      "Yết Kiêu tài thuỷ chiến; Dã Tượng tài thuần phục voi",
+      "Cả hai đều giỏi làm thơ và viết sử",
+      "Yết Kiêu giỏi đúc đồng; Dã Tượng giỏi dệt vải",
+      "Yết Kiêu tài bắn nỏ; Dã Tượng tài tính toán"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 45",
+    "explanation": "Yết Kiêu có tài về thuỷ chiến, còn Dã Tượng có tài thuần phục voi và chỉ huy đội tượng binh."
+  },
+  {
+    "id": "lsdl5-b10-mcq-06",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Danh hiệu 'Tam khôi' trong kì thi Thái học sinh thời Trần gồm ba vị trí nào?",
+    "options": ["Trạng nguyên, Bảng nhãn, Thám hoa", "Tiến sĩ, Cử nhân, Tú tài", "Thượng thư, Thái sư, Tư nghiệp", "Vua, Thượng hoàng, Thái tử"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 45",
+    "explanation": "Kì thi Thái học sinh tôn vinh ba người xuất sắc nhất là Trạng nguyên, Bảng nhãn, Thám hoa."
+  },
+  {
+    "id": "lsdl5-b10-mcq-07",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Nguyễn Hiền đỗ Trạng nguyên năm bao nhiêu tuổi?",
+    "options": ["11 tuổi", "13 tuổi", "16 tuổi", "18 tuổi"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 46",
+    "explanation": "Năm 13 tuổi, Nguyễn Hiền đã thi đỗ Trạng nguyên, là Trạng nguyên trẻ tuổi nhất Việt Nam."
+  },
+  {
+    "id": "lsdl5-b10-mcq-08",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Chu Văn An dâng sớ gì đòi chém bảy viên quan nịnh thần dưới thời Trần Dụ Tông?",
+    "options": ["Chiếu dời đô", "Thất trảm sớ", "Bình Ngô sách", "Hồng Đức bản đồ"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 46",
+    "explanation": "Chu Văn An dâng Thất trảm sớ, khi vua không nghe ông từ quan về Chí Linh (nay thuộc TP. Hải Phòng)."
+  },
+  {
+    "id": "lsdl5-b10-mcq-09",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Quân Mông – Nguyên xâm lược Đại Việt ba lần vào các năm nào?",
+    "options": ["1075, 1076, 1077", "1258, 1285, 1287–1288", "1416, 1418, 1427", "1226, 1258, 1288"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 47",
+    "explanation": "Quân Mông – Nguyên ba lần xâm lược Đại Việt vào các năm 1258, 1285 và 1287–1288."
+  },
+  {
+    "id": "lsdl5-b10-mcq-10",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Câu nói nổi tiếng 'Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo' là của ai?",
+    "options": ["Trần Thủ Độ", "Trần Quốc Toản", "Trần Quốc Tuấn", "Phạm Ngũ Lão"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 47",
+    "explanation": "Năm 1258, Thái sư Trần Thủ Độ trả lời vua Trần Thái Tông câu nói nổi tiếng này."
+  },
+  {
+    "id": "lsdl5-b10-mcq-11",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Tại Hội nghị Diên Hồng đầu năm 1285, các bô lão đã đồng thanh hô gì?",
+    "options": ["Hoà!", "Đánh!", "Chạy!", "Rút!"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 47",
+    "explanation": "Muôn người như một đều đồng thanh hô 'Đánh!', thể hiện quyết tâm chống giặc của toàn dân."
+  },
+  {
+    "id": "lsdl5-b10-mcq-12",
+    "lessonId": "b10",
+    "type": "mcq",
+    "prompt": "Tướng giặc nào bị bắt sống trong trận thuỷ chiến trên sông Bạch Đằng năm 1288?",
+    "options": ["Quách Quỳ", "Liễu Thăng", "Ô Mã Nhi", "Vương Thông"],
+    "answerIndex": 2,
+    "sgkRef": "Trang 48",
+    "explanation": "Thuyền giặc vướng bãi cọc vỡ đắm rất nhiều và tướng giặc Ô Mã Nhi bị bắt sống."
+  },
+  {
+    "id": "lsdl5-b10-fill-01",
+    "lessonId": "b10",
+    "type": "fill",
+    "prompt": "Triều Trần được thành lập vào năm nào?",
+    "acceptedAnswers": ["1226", "năm 1226"],
+    "placeholder": "Nhập năm...",
+    "sgkRef": "Trang 44",
+    "explanation": "Năm 1226, Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh."
+  },
+  {
+    "id": "lsdl5-b10-fill-02",
+    "lessonId": "b10",
+    "type": "fill",
+    "prompt": "Người bóp nát quả cam và thêu lá cờ sáu chữ vàng 'Phá cường địch, báo hoàng ân' là ai?",
+    "acceptedAnswers": ["Trần Quốc Toản"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 47",
+    "explanation": "Trần Quốc Toản còn nhỏ không được dự Hội nghị Bình Than nên bóp nát quả cam rồi về tập hợp gia nô đánh giặc."
+  },
+  {
+    "id": "lsdl5-b10-fill-03",
+    "lessonId": "b10",
+    "type": "fill",
+    "prompt": "Ai là vị tổng chỉ huy bố trí bãi cọc ngầm trên sông Bạch Đằng năm 1288?",
+    "acceptedAnswers": ["Trần Quốc Tuấn", "Hưng Đạo Vương"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 48",
+    "explanation": "Trần Quốc Tuấn chỉ huy trận thuỷ chiến Bạch Đằng (1288) kết thúc thắng lợi cuộc kháng chiến."
+  },
+  {
+    "id": "lsdl5-b10-fill-04",
+    "lessonId": "b10",
+    "type": "fill",
+    "prompt": "Người thầy nổi tiếng được thờ tại Văn Miếu – Quốc Tử Giám, tác giả Thất trảm sớ là ai?",
+    "acceptedAnswers": ["Chu Văn An"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 46",
+    "explanation": "Chu Văn An là Tư nghiệp Quốc Tử Giám, được mệnh danh người thầy lưu danh muôn đời."
+  },
+  {
+    "id": "lsdl5-b10-essay-01",
+    "lessonId": "b10",
+    "type": "essay",
+    "prompt": "Trình bày tóm tắt diễn biến và kết quả trận thuỷ chiến trên sông Bạch Đằng năm 1288.",
+    "modelAnswer": "Khi quân Nguyên rút lui theo đường thuỷ qua sông Bạch Đằng, Trần Quốc Tuấn bố trí bãi cọc ngầm ở cửa sông. Lúc thuỷ triều lên, quân ta ra khiêu chiến rồi giả thua nhử địch lọt vào trận địa mai phục đúng khi thuỷ triều rút nhanh. Quân hai bên bờ tấn công quyết liệt, thuyền giặc vướng cọc vỡ đắm, tướng Ô Mã Nhi bị bắt sống. Chiến thắng kết thúc hoàn toàn cuộc kháng chiến chống Mông – Nguyên.",
+    "rubricPoints": [
+      { "text": "Trần Quốc Tuấn bố trí bãi cọc ngầm trên sông Bạch Đằng", "keywords": ["Trần Quốc Tuấn", "cọc ngầm", "bãi cọc"] },
+      { "text": "Nhử địch khi thuỷ triều lên, đánh úp lúc thuỷ triều rút", "keywords": ["thuỷ triều", "thủy triều", "giả thua", "nhử địch"] },
+      { "text": "Thuyền giặc vỡ đắm, bắt sống Ô Mã Nhi, kết thúc kháng chiến", "keywords": ["Ô Mã Nhi", "bắt sống", "vỡ", "kết thúc"] }
+    ],
+    "sgkRef": "Trang 48",
+    "explanation": "Dựa theo câu chuyện Trận thuỷ chiến trên sông Bạch Đằng năm 1288 trang 48."
+  },
+  {
+    "id": "lsdl5-b10-essay-02",
+    "lessonId": "b10",
+    "type": "essay",
+    "prompt": "Nêu những nét chính về chính trị, quân đội và giáo dục khoa cử thời Triều Trần.",
+    "modelAnswer": "Về chính trị, Triều Trần tổ chức bộ máy chặt chẽ và thực hiện chế độ Thượng hoàng. Về quân đội, tổ chức quy củ theo chính sách 'ngụ binh ư nông'. Về giáo dục khoa cử, mở nhiều trường học, tổ chức kì thi Thái học sinh, đặt danh hiệu 'Tam khôi' và đào tạo nhiều nhân tài như Nguyễn Hiền, Mạc Đĩnh Chi, Chu Văn An.",
+    "rubricPoints": [
+      { "text": "Chính trị: thực hiện chế độ Thượng hoàng", "keywords": ["Thượng hoàng", "chặt chẽ"] },
+      { "text": "Quân đội: chính sách ngụ binh ư nông", "keywords": ["ngụ binh ư nông", "quy củ"] },
+      { "text": "Giáo dục: thi Thái học sinh, danh hiệu Tam khôi, các nhân tài", "keywords": ["Thái học sinh", "Tam khôi", "Nguyễn Hiền", "Chu Văn An"] }
+    ],
+    "sgkRef": "Trang 44–45",
+    "explanation": "Tổng hợp theo bảng Luyện tập 1 SGK trang 49."
+  },
+  {
+    "id": "lsdl5-b10-essay-03",
+    "lessonId": "b10",
+    "type": "essay",
+    "prompt": "Kể lại câu chuyện Lá cờ thêu sáu chữ vàng và nêu phẩm chất đáng học hỏi của Trần Quốc Toản.",
+    "modelAnswer": "Khi nhà vua mở Hội nghị Bình Than (Bắc Ninh), Trần Quốc Toản còn nhỏ không được dự họp nhưng vẫn xin vào, được vua ban quả cam. Ông căm giận giặc nên bóp nát quả cam không hay. Về nhà, ông tập hợp gia nô thêu lá cờ sáu chữ 'Phá cường địch, báo hoàng ân' rồi anh dũng chiến đấu và hi sinh năm 18 tuổi. Câu chuyện thể hiện lòng yêu nước và ý chí dũng cảm của tuổi trẻ.",
+    "rubricPoints": [
+      { "text": "Không được dự Hội nghị Bình Than, bóp nát quả cam", "keywords": ["Bình Than", "quả cam", "bóp nát"] },
+      { "text": "Thêu lá cờ sáu chữ 'Phá cường địch, báo hoàng ân'", "keywords": ["Phá cường địch", "báo hoàng ân", "lá cờ"] },
+      { "text": "Phẩm chất: yêu nước, căm thù giặc, dũng cảm", "keywords": ["yêu nước", "dũng cảm", "căm giận", "chí khí"] }
+    ],
+    "sgkRef": "Trang 47",
+    "explanation": "Theo câu chuyện Lá cờ thêu sáu chữ vàng SGK trang 47."
+  },
+  {
+    "id": "lsdl5-b12-mcq-01",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Khởi nghĩa Lam Sơn do Lê Lợi lãnh đạo diễn ra trong khoảng thời gian nào?",
+    "options": ["1418 – 1427", "1428 – 1460", "1460 – 1497", "1258 – 1288"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 51–52",
+    "explanation": "Khởi nghĩa Lam Sơn bùng nổ năm 1418 ở Thanh Hoá và giành thắng lợi hoàn toàn năm 1427 (10 năm)."
+  },
+  {
+    "id": "lsdl5-b12-mcq-02",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Năm 1416, Lê Lợi cùng 18 anh hùng hào kiệt đã tổ chức sự kiện nào để thề đánh đuổi giặc Minh?",
+    "options": ["Hội nghị Diên Hồng", "Hội nghị Bình Than", "Hội thề Lũng Nhai", "Lễ Khao lề thế lính"],
+    "answerIndex": 2,
+    "sgkRef": "Trang 52",
+    "explanation": "Năm 1416, Lê Lợi cùng 18 anh hùng hào kiệt tổ chức Hội thề Lũng Nhai."
+  },
+  {
+    "id": "lsdl5-b12-mcq-03",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Trong khởi nghĩa Lam Sơn, Nguyễn Trãi đã dâng lên Lê Lợi văn bản nào với phương châm thu phục lòng người?",
+    "options": ["Chiếu dời đô", "Bình Ngô sách", "Thất trảm sớ", "Đại thành toán pháp"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 52",
+    "explanation": "Nguyễn Trãi dâng bản 'Bình Ngô sách' và thay mặt Lê Lợi viết bảy bức thư gửi Vương Thông."
+  },
+  {
+    "id": "lsdl5-b12-mcq-04",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Khi giặc Minh vây kín núi Chí Linh (Thanh Hoá) năm 1418, ai đã mặc áo hoàng bào giả làm Lê Lợi để cứu chúa?",
+    "options": ["Nguyễn Trãi", "Lê Lai", "Nguyễn Chích", "Trần Nguyên Hãn"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 52",
+    "explanation": "Lê Lai đã mặc áo hoàng bào xông trận để Lê Lợi cùng nghĩa quân rút khỏi vòng vây."
+  },
+  {
+    "id": "lsdl5-b12-mcq-05",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Câu dân gian 'Hăm mốt Lê Lai, hăm hai Lê Lợi' nhắc đến điều gì?",
+    "options": ["Ngày sinh của hai ông", "Ngày giỗ của Lê Lai (21–8 âm lịch) và Lê Lợi (22–8 âm lịch)", "Số trận thắng ở Chi Lăng", "Số năm khởi nghĩa"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 53",
+    "explanation": "Nhớ ơn Lê Lai, hằng năm nhân dân tổ chức giỗ Lê Lai trước ngày giỗ Lê Lợi một ngày."
+  },
+  {
+    "id": "lsdl5-b12-mcq-06",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Ải Chi Lăng (nơi diễn ra trận đánh quyết định chống viện binh nhà Minh) thuộc địa phương nào?",
+    "options": ["Xã Chi Lăng, tỉnh Lạng Sơn", "Tỉnh Thanh Hoá", "Thành phố Hà Nội", "Tỉnh Ninh Bình"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 53",
+    "explanation": "Ải Chi Lăng thuộc địa phận xã Chi Lăng, tỉnh Lạng Sơn, dài hơn 4 km, hai bên núi đá hiểm trở."
+  },
+  {
+    "id": "lsdl5-b12-mcq-07",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Viên tướng nhà Minh bị trúng mũi lao tử trận bên sườn núi Mã Yên ở ải Chi Lăng là ai?",
+    "options": ["Vương Thông", "Liễu Thăng", "Ô Mã Nhi", "Quách Quỳ"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 53",
+    "explanation": "Liễu Thăng dẫn viện binh tiến vào ải Chi Lăng bị phục kích và chết bên sườn núi Mã Yên."
+  },
+  {
+    "id": "lsdl5-b12-mcq-08",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Năm 1428, Lê Lợi lên ngôi vua lập ra Triều Hậu Lê, khôi phục quốc hiệu là gì?",
+    "options": ["Văn Lang", "Âu Lạc", "Đại Việt", "Đại Nam"],
+    "answerIndex": 2,
+    "sgkRef": "Trang 54",
+    "explanation": "Năm 1428, Lê Lợi lên ngôi, lập Triều Hậu Lê, khôi phục Quốc hiệu Đại Việt, đóng đô ở Đông Kinh (Thăng Long)."
+  },
+  {
+    "id": "lsdl5-b12-mcq-09",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Triều Hậu Lê phát triển thịnh đạt nhất dưới thời vị vua nào (1460–1497)?",
+    "options": ["Lê Thái Tông", "Lê Thánh Tông", "Lê Long Đĩnh", "Lý Thái Tổ"],
+    "answerIndex": 1,
+    "sgkRef": "Trang 54",
+    "explanation": "Vua Lê Thánh Tông trị vì lâu nhất (1460–1497), đưa đất nước đạt nhiều thành tựu cải cách rực rỡ."
+  },
+  {
+    "id": "lsdl5-b12-mcq-10",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Bộ luật và bản đồ nổi tiếng được ban hành dưới thời vua Lê Thánh Tông là gì?",
+    "options": [
+      "Quốc triều hình luật và Hồng Đức bản đồ",
+      "Đại Nam nhất thống toàn đồ và UNCLOS",
+      "Thất trảm sớ và Bình Ngô sách",
+      "Đại thành toán pháp và Đại Việt sử ký toàn thư"
+    ],
+    "answerIndex": 0,
+    "sgkRef": "Trang 54",
+    "explanation": "Vua Lê Thánh Tông cho vẽ Hồng Đức bản đồ, ban hành Quốc triều hình luật và lập bia đá ở Văn Miếu – Quốc Tử Giám."
+  },
+  {
+    "id": "lsdl5-b12-mcq-11",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Nhà sử học Ngô Sỹ Liên nổi tiếng với bộ sử nào thời Hậu Lê?",
+    "options": ["Đại Việt sử ký toàn thư", "Đại thành toán pháp", "Lịch sử nước ta", "Bình Ngô sách"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 54",
+    "explanation": "Ngô Sỹ Liên soạn bộ 'Đại Việt sử ký toàn thư', ghi lại lịch sử nước ta từ thời Hùng Vương đến Triều Hậu Lê."
+  },
+  {
+    "id": "lsdl5-b12-mcq-12",
+    "lessonId": "b12",
+    "type": "mcq",
+    "prompt": "Lương Thế Vinh được dân gian gọi là 'Trạng Lường' và soạn cuốn sách nổi tiếng nào?",
+    "options": ["Đại thành toán pháp", "Đại Việt sử ký toàn thư", "Chiếu dời đô", "Quốc triều hình luật"],
+    "answerIndex": 0,
+    "sgkRef": "Trang 55",
+    "explanation": "Lương Thế Vinh (quê xã Thành Lợi, tỉnh Ninh Bình) soạn cuốn Đại thành toán pháp và giải đố cân voi của sứ Minh."
+  },
+  {
+    "id": "lsdl5-b12-fill-01",
+    "lessonId": "b12",
+    "type": "fill",
+    "prompt": "Lê Lợi lên ngôi lập ra Triều Hậu Lê vào năm nào?",
+    "acceptedAnswers": ["1428", "năm 1428"],
+    "placeholder": "Nhập năm...",
+    "sgkRef": "Trang 54",
+    "explanation": "Sau khi khởi nghĩa Lam Sơn thắng lợi năm 1427, năm 1428 Lê Lợi lên ngôi lập Triều Hậu Lê."
+  },
+  {
+    "id": "lsdl5-b12-fill-02",
+    "lessonId": "b12",
+    "type": "fill",
+    "prompt": "Ai là người dâng bản 'Bình Ngô sách' cho Lê Lợi trong khởi nghĩa Lam Sơn?",
+    "acceptedAnswers": ["Nguyễn Trãi"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 52",
+    "explanation": "Nguyễn Trãi dâng 'Bình Ngô sách' với phương châm thu phục lòng người."
+  },
+  {
+    "id": "lsdl5-b12-fill-03",
+    "lessonId": "b12",
+    "type": "fill",
+    "prompt": "Tướng giặc Minh nào tử trận ở ải Chi Lăng?",
+    "acceptedAnswers": ["Liễu Thăng"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 53",
+    "explanation": "Liễu Thăng bị trúng mũi lao, chết bên sườn núi Mã Yên ở ải Chi Lăng."
+  },
+  {
+    "id": "lsdl5-b12-fill-04",
+    "lessonId": "b12",
+    "type": "fill",
+    "prompt": "Vị Trạng nguyên thời Hậu Lê nổi tiếng giải đố cân voi của sứ nhà Minh là ai?",
+    "acceptedAnswers": ["Lương Thế Vinh", "Trạng Lường"],
+    "placeholder": "Nhập họ tên...",
+    "sgkRef": "Trang 55",
+    "explanation": "Lương Thế Vinh quê xã Thành Lợi, tỉnh Ninh Bình, được gọi là Trạng Lường."
+  },
+  {
+    "id": "lsdl5-b12-essay-01",
+    "lessonId": "b12",
+    "type": "essay",
+    "prompt": "Kể lại diễn biến chính và kết quả trận Chi Lăng trong khởi nghĩa Lam Sơn.",
+    "modelAnswer": "Khi nghĩa quân Lam Sơn bao vây Đông Quan, nhà Minh cử viện binh do Liễu Thăng cầm đầu tiến vào Lạng Sơn. Tại ải Chi Lăng (thung lũng hiểm trở dài hơn 4 km), kị binh nghĩa quân ra nghênh chiến rồi giả thua để nhử giặc vào cánh đồng lầy. Từ hai bên sườn núi, nghĩa quân phục kích bắn tên, phóng lao; Liễu Thăng chết bên sườn núi Mã Yên. Hơn một vạn viện binh bị tiêu diệt, quân Minh tháo chạy.",
+    "rubricPoints": [
+      { "text": "Liễu Thăng dẫn viện binh tiến vào ải Chi Lăng (Lạng Sơn)", "keywords": ["Liễu Thăng", "Chi Lăng", "Lạng Sơn"] },
+      { "text": "Nghĩa quân giả thua nhử vào đồng lầy rồi phục kích hai bên sườn núi", "keywords": ["giả thua", "phục kích", "đồng lầy", "sườn núi"] },
+      { "text": "Liễu Thăng tử trận ở núi Mã Yên, hơn một vạn giặc bị tiêu diệt", "keywords": ["Mã Yên", "tử trận", "chết", "một vạn"] }
+    ],
+    "sgkRef": "Trang 53",
+    "explanation": "Dựa theo câu chuyện Trận Chi Lăng SGK trang 53."
+  },
+  {
+    "id": "lsdl5-b12-essay-02",
+    "lessonId": "b12",
+    "type": "essay",
+    "prompt": "Nêu những đóng góp tiêu biểu của vua Lê Thánh Tông dưới thời Triều Hậu Lê.",
+    "modelAnswer": "Dưới thời Lê Thánh Tông (1460–1497), nhà vua tiến hành nhiều cải cách và chú trọng bảo vệ biên cương. Ông cho vẽ Hồng Đức bản đồ, ban hành bộ Quốc triều hình luật, tổ chức đều đặn khoa thi Tiến sĩ và cho lập bia đá ở Văn Miếu – Quốc Tử Giám để vinh danh người đỗ đạt, kiên quyết giữ gìn từng tấc đất biên cương.",
+    "rubricPoints": [
+      { "text": "Cho vẽ Hồng Đức bản đồ và ban hành bộ Quốc triều hình luật", "keywords": ["Hồng Đức", "Quốc triều hình luật"] },
+      { "text": "Tổ chức khoa thi Tiến sĩ, lập bia đá ở Văn Miếu – Quốc Tử Giám", "keywords": ["Tiến sĩ", "bia đá", "Văn Miếu"] },
+      { "text": "Kiên quyết bảo vệ chủ quyền biên cương Tổ quốc", "keywords": ["biên cương", "bảo vệ", "núi", "sông"] }
+    ],
+    "sgkRef": "Trang 54",
+    "explanation": "Theo câu chuyện Lê Thánh Tông – nhà chính trị tài ba SGK trang 54."
+  },
+  {
+    "id": "lsdl5-b12-essay-03",
+    "lessonId": "b12",
+    "type": "essay",
+    "prompt": "Trạng Lường Lương Thế Vinh đã dùng cách nào để cân con voi theo lời đố của sứ thần nhà Minh?",
+    "modelAnswer": "Lương Thế Vinh sai người dắt voi xuống thuyền, đánh dấu mép nước bên mạn thuyền rồi dắt voi lên. Tiếp theo, ông cho đổ đá xuống thuyền đến khi thuyền chìm xuống đúng dấu cũ. Cuối cùng chỉ việc đưa số đá đó lên cân sẽ biết được cân nặng của con voi.",
+    "rubricPoints": [
+      { "text": "Dắt voi xuống thuyền và đánh dấu mép nước", "keywords": ["dắt voi", "xuống thuyền", "đánh dấu", "mép nước"] },
+      { "text": "Dắt voi lên, đổ đá xuống đến đúng vạch dấu cũ", "keywords": ["đổ đá", "dấu cũ"] },
+      { "text": "Đem số đá đó lên cân để biết trọng lượng voi", "keywords": ["cân", "đá"] }
+    ],
+    "sgkRef": "Trang 55",
+    "explanation": "Dựa theo câu chuyện Trạng Lường Lương Thế Vinh SGK trang 55."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "b01",
+    "number": 1,
+    "title": "Vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca",
+    "shortTitle": "Vị trí & Biểu tượng",
+    "group": "dia-li",
+    "pageRange": "5–8",
+    "color": "#DC2626",
+    "summary": "Việt Nam ở Đông Nam Á, có 34 đơn vị hành chính cấp tỉnh (6 thành phố, 28 tỉnh), cùng ý nghĩa Quốc kì, Quốc huy, Quốc ca."
+  },
+  {
+    "id": "b03",
+    "number": 3,
+    "title": "Biển, đảo Việt Nam",
+    "shortTitle": "Biển, đảo Việt Nam",
+    "group": "dia-li",
+    "pageRange": "16–19",
+    "color": "#0284C7",
+    "summary": "Vùng biển nước ta thuộc Biển Đông, gồm nhiều đảo và hai quần đảo lớn Hoàng Sa, Trường Sa cùng truyền thống giữ biển qua các thời kì."
+  },
+  {
+    "id": "b05",
+    "number": 5,
+    "title": "Nhà nước Văn Lang, Nhà nước Âu Lạc",
+    "shortTitle": "Văn Lang & Âu Lạc",
+    "group": "lich-su",
+    "pageRange": "25–28",
+    "color": "#15803D",
+    "summary": "Những quốc gia đầu tiên trên lãnh thổ Việt Nam: thời Hùng Vương, An Dương Vương, văn hoá Đông Sơn và truyền thuyết giữ nước."
+  },
+  {
+    "id": "b09",
+    "number": 9,
+    "title": "Triều Lý và việc định đô ở Thăng Long",
+    "shortTitle": "Triều Lý & Thăng Long",
+    "group": "lich-su",
+    "pageRange": "40–43",
+    "color": "#4338CA",
+    "summary": "Lý Thái Tổ dời đô về Thăng Long (1010), Chiếu dời đô, Nguyên phi Ỷ Lan, Từ Đạo Hạnh và chiến thắng chống Tống của Lý Thường Kiệt."
+  },
+  {
+    "id": "b10",
+    "number": 10,
+    "title": "Triều Trần xây dựng đất nước và kháng chiến chống quân Mông – Nguyên xâm lược",
+    "shortTitle": "Triều Trần & Mông–Nguyên",
+    "group": "lich-su",
+    "pageRange": "44–49",
+    "color": "#7C3AED",
+    "summary": "Chế độ Thượng hoàng, giáo dục khoa cử, ba lần kháng chiến chống Mông – Nguyên (1258, 1285, 1287–1288) và chiến thắng Bạch Đằng."
+  },
+  {
+    "id": "b12",
+    "number": 12,
+    "title": "Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+    "shortTitle": "Lam Sơn & Hậu Lê",
+    "group": "lich-su",
+    "pageRange": "51–55",
+    "color": "#C2410C",
+    "summary": "Khởi nghĩa Lam Sơn (1418–1427), trận Chi Lăng, vua Lê Thánh Tông, Hồng Đức bản đồ, Quốc triều hình luật và các danh nhân văn hoá."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "lich-su-dia-li",
+    "name": "Lịch sử và Địa lí",
+    "shortName": "Sử & Địa",
+    "description": "Ôn tập 6 bài trọng tâm cuối kì 1 (bản SGK Kết nối tri thức 2026) bằng sơ đồ Mindmap, trắc nghiệm và tự luận.",
+    "icon": "globe",
+    "color": "#2563EB",
+    "status": "ready",
+    "termLabel": "Ôn tập Cuối kì 1",
+    "dataPath": "./data/lich-su-dia-li"
+  },
+  {
+    "id": "khoa-hoc",
+    "name": "Khoa học",
+    "shortName": "Khoa học",
+    "description": "Khám phá chất, năng lượng, thực vật, động vật và cơ thể người.",
+    "icon": "flask",
+    "color": "#0D9488",
+    "status": "coming-soon",
+    "termLabel": "Sắp cập nhật"
+  },
+  {
+    "id": "tieng-viet",
+    "name": "Tiếng Việt",
+    "shortName": "Tiếng Việt",
+    "description": "Luyện từ và câu, đọc hiểu và tập làm văn học kì 1.",
+    "icon": "book",
+    "color": "#EA580C",
+    "status": "coming-soon",
+    "termLabel": "Sắp cập nhật"
+  },
+  {
+    "id": "toan",
+    "name": "Toán",
+    "shortName": "Toán",
+    "description": "Số thập phân, hình học cơ bản và bài toán có lời văn lớp 5.",
+    "icon": "calculator",
+    "color": "#7C3AED",
+    "status": "coming-soon",
+    "termLabel": "Sắp cập nhật"
+  },
+  {
+    "id": "tieng-anh",
+    "name": "Tiếng Anh",
+    "shortName": "Tiếng Anh",
+    "description": "Từ vựng, mẫu câu giao tiếp và luyện đọc hiểu cơ bản.",
+    "icon": "message",
+    "color": "#DB2777",
+    "status": "coming-soon",
+    "termLabel": "Sắp cập nhật"
+  }
+]

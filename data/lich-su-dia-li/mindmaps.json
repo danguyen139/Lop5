@@ -1,0 +1,433 @@
+{
+  "b01": {
+    "lessonId": "b01",
+    "title": "Bài 1: Vị trí địa lí, lãnh thổ, ĐVHC & Quốc kì, Quốc huy, Quốc ca",
+    "color": "#DC2626",
+    "branches": [
+      {
+        "id": "b01-vitri",
+        "label": "1. Vị trí địa lí",
+        "keywords": ["Đông Nam Á", "châu Á"],
+        "children": [
+          {
+            "id": "b01-vitri-tiepgiap",
+            "label": "Tiếp giáp",
+            "note": "Trên đất liền và trên biển (Trang 5)",
+            "keywords": ["Trung Quốc", "Lào", "Cam-pu-chia", "Biển Đông"]
+          },
+          {
+            "id": "b01-vitri-anhhuong",
+            "label": "Ảnh hưởng",
+            "note": "Đối với tự nhiên và sản xuất (Trang 7)",
+            "keywords": ["nhiệt đới ẩm gió mùa", "cây trồng nhiệt đới", "giao thông biển", "nhiều bão"]
+          }
+        ]
+      },
+      {
+        "id": "b01-lanhtho",
+        "label": "2. Lãnh thổ & ĐVHC",
+        "keywords": ["hình chữ S", "34 đơn vị"],
+        "children": [
+          {
+            "id": "b01-lanhtho-phamvi",
+            "label": "Thành phần lãnh thổ",
+            "note": "Đất liền, đảo, quần đảo trên Biển Đông (Trang 7)",
+            "keywords": ["vùng đất", "vùng biển", "vùng trời"]
+          },
+          {
+            "id": "b01-lanhtho-cuc",
+            "label": "Địa danh tiêu biểu",
+            "note": "Hai đầu đất nước (Trang 5)",
+            "keywords": ["Lũng Cú - Tuyên Quang", "Mũi Cà Mau"]
+          },
+          {
+            "id": "b01-lanhtho-tp",
+            "label": "6 thành phố TW (2025)",
+            "note": "Còn lại là 28 tỉnh (Trang 7)",
+            "keywords": ["Hà Nội", "Hải Phòng", "Huế", "Đà Nẵng", "TP. Hồ Chí Minh", "Cần Thơ"]
+          }
+        ]
+      },
+      {
+        "id": "b01-quocki",
+        "label": "3. Quốc kì",
+        "note": "Hình chữ nhật, rộng = 2/3 dài (Trang 7)",
+        "keywords": ["nền đỏ", "sao vàng 5 cánh"],
+        "children": [
+          {
+            "id": "b01-quocki-mau",
+            "label": "Ý nghĩa màu sắc",
+            "keywords": ["đỏ: cách mạng", "vàng: dân tộc"]
+          },
+          {
+            "id": "b01-quocki-sao",
+            "label": "5 cánh sao đoàn kết",
+            "keywords": ["trí thức", "nông dân", "công nhân", "thương nhân", "binh sĩ"]
+          }
+        ]
+      },
+      {
+        "id": "b01-quochuy-ca",
+        "label": "4. Quốc huy & Quốc ca",
+        "keywords": ["biểu tượng Tổ quốc"],
+        "children": [
+          {
+            "id": "b01-quochuy",
+            "label": "Quốc huy (hình tròn)",
+            "note": "Dòng chữ CHXHCN Việt Nam (Trang 8)",
+            "keywords": ["bông lúa: nông nghiệp", "bánh xe: công nghiệp"]
+          },
+          {
+            "id": "b01-quocca",
+            "label": "Quốc ca (Tiến quân ca)",
+            "note": "Chọn làm Quốc ca năm 1946 (Trang 8)",
+            "keywords": ["Văn Cao", "1944", "1946"]
+          }
+        ]
+      }
+    ]
+  },
+  "b03": {
+    "lessonId": "b03",
+    "title": "Bài 3: Biển, đảo Việt Nam",
+    "color": "#0284C7",
+    "branches": [
+      {
+        "id": "b03-vitri",
+        "label": "1. Vùng biển & đảo lớn",
+        "note": "Thuộc Biển Đông, hàng nghìn đảo (Trang 16)",
+        "keywords": ["Biển Đông"],
+        "children": [
+          {
+            "id": "b03-dao-bac",
+            "label": "Vịnh Bắc Bộ & Bắc Trung Bộ",
+            "keywords": ["Bạch Long Vĩ (Hải Phòng)", "Cát Bà (Hải Phòng)", "Cồn Cỏ (Quảng Trị)"]
+          },
+          {
+            "id": "b03-dao-trung-nam",
+            "label": "Miền Trung & Nam Bộ",
+            "note": "Cập nhật theo bản 2025/2026 (Trang 16)",
+            "keywords": ["Lý Sơn (Quảng Ngãi)", "Côn Sơn (TP. Hồ Chí Minh)", "Phú Quốc (An Giang)"]
+          },
+          {
+            "id": "b03-quandao",
+            "label": "Hai quần đảo lớn nhất",
+            "keywords": ["Hoàng Sa (Đà Nẵng)", "Trường Sa (Khánh Hoà)"]
+          },
+          {
+            "id": "b03-halong",
+            "label": "Vịnh Hạ Long",
+            "note": "Quảng Ninh, gần 2 000 đảo (Trang 17)",
+            "keywords": ["UNESCO", "Di sản thiên nhiên"]
+          }
+        ]
+      },
+      {
+        "id": "b03-chua-nguyen",
+        "label": "2. Thời các chúa Nguyễn",
+        "note": "Thế kỉ XVII (Trang 17–18)",
+        "keywords": ["đội Hoàng Sa", "đội Bắc Hải"],
+        "children": [
+          {
+            "id": "b03-doihs",
+            "label": "Nhiệm vụ đội Hoàng Sa",
+            "note": "70 người từ xã An Vĩnh, đặc khu Lý Sơn",
+            "keywords": ["Nguyễn Phúc Nguyên", "tháng 3 đến tháng 8"]
+          },
+          {
+            "id": "b03-khaole",
+            "label": "Tri ân & cầu bình an",
+            "keywords": ["lễ Khao lề thế lính"]
+          }
+        ]
+      },
+      {
+        "id": "b03-trieu-nguyen",
+        "label": "3. Triều Nguyễn & Pháp thuộc",
+        "note": "Thế kỉ XIX – XX (Trang 18)",
+        "keywords": ["Minh Mạng", "1836", "1938"],
+        "children": [
+          {
+            "id": "b03-tn-bandodoc",
+            "label": "Triều Nguyễn",
+            "keywords": ["Đại Nam nhất thống toàn đồ", "Phạm Hữu Nhật", "10 bài gỗ"]
+          },
+          {
+            "id": "b03-phap",
+            "label": "Thời Pháp thuộc",
+            "keywords": ["lập đơn vị hành chính", "bia năm 1938"]
+          }
+        ]
+      },
+      {
+        "id": "b03-hiennay",
+        "label": "4. Thời hiện đại (CHXHCN Việt Nam)",
+        "note": "Trang 19",
+        "keywords": ["UNCLOS 1982"],
+        "children": [
+          {
+            "id": "b03-hn-phaply",
+            "label": "Pháp luật & hành chính",
+            "keywords": ["đặc khu Trường Sa", "kinh tế biển", "quốc phòng"]
+          }
+        ]
+      }
+    ]
+  },
+  "b05": {
+    "lessonId": "b05",
+    "title": "Bài 5: Nhà nước Văn Lang, Nhà nước Âu Lạc",
+    "color": "#15803D",
+    "branches": [
+      {
+        "id": "b05-vanlang",
+        "label": "1. Nhà nước Văn Lang",
+        "note": "Thế kỉ VII TCN (Trang 25–26)",
+        "keywords": ["15 bộ", "18 đời Hùng Vương"],
+        "children": [
+          {
+            "id": "b05-vl-kinhdo",
+            "label": "Kinh đô & văn hoá",
+            "keywords": ["Phong Châu (Phú Thọ)", "văn hoá Đông Sơn", "trống đồng"]
+          },
+          {
+            "id": "b05-vl-truyenthuyet",
+            "label": "Truyền thuyết gắn liền",
+            "keywords": ["Con Rồng cháu Tiên", "Sơn Tinh, Thuỷ Tinh"]
+          }
+        ]
+      },
+      {
+        "id": "b05-aulac",
+        "label": "2. Nhà nước Âu Lạc",
+        "note": "Năm 208 TCN (Trang 26)",
+        "keywords": ["Thục Phán", "An Dương Vương"],
+        "children": [
+          {
+            "id": "b05-al-kinhdo",
+            "label": "Kinh đô & thành quách",
+            "note": "Nay thuộc xã Đông Anh, TP. Hà Nội",
+            "keywords": ["Cổ Loa (Hà Nội)", "nỏ thần", "mũi tên đồng"]
+          }
+        ]
+      },
+      {
+        "id": "b05-kinhte",
+        "label": "3. Đời sống kinh tế",
+        "note": "Trang 26–27",
+        "keywords": ["làm ruộng", "đúc đồng"],
+        "children": [
+          {
+            "id": "b05-kt-nong",
+            "label": "Nông nghiệp",
+            "keywords": ["trồng lúa", "trồng dâu nuôi tằm", "dệt vải"]
+          },
+          {
+            "id": "b05-kt-thucong",
+            "label": "Thủ công & trị thuỷ",
+            "keywords": ["làm đồ gốm", "đan lát", "đóng thuyền", "chống lũ lụt"]
+          }
+        ]
+      },
+      {
+        "id": "b05-chongxam",
+        "label": "4. Đấu tranh chống ngoại xâm",
+        "note": "Trang 27–28",
+        "keywords": ["quân Tần", "Triệu Đà"],
+        "children": [
+          {
+            "id": "b05-cx-tan",
+            "label": "Chống quân Tần (cuối TK III TCN)",
+            "keywords": ["Thục Phán chỉ huy", "thắng lợi"]
+          },
+          {
+            "id": "b05-cx-trieuda",
+            "label": "Chống Triệu Đà",
+            "keywords": ["Trọng Thuỷ", "Mỵ Châu", "mất nỏ thần"]
+          }
+        ]
+      }
+    ]
+  },
+  "b09": {
+    "lessonId": "b09",
+    "title": "Bài 9: Triều Lý và việc định đô ở Thăng Long",
+    "color": "#4338CA",
+    "branches": [
+      {
+        "id": "b09-dinhdo",
+        "label": "1. Định đô ở Thăng Long",
+        "note": "Trang 40–41",
+        "keywords": ["1009", "1010", "Lý Thái Tổ"],
+        "children": [
+          {
+            "id": "b09-dd-nguon",
+            "label": "Lập Triều Lý (1009)",
+            "note": "Quê phường Từ Sơn, tỉnh Bắc Ninh",
+            "keywords": ["Lý Công Uẩn", "nhà sư Vạn Hạnh"]
+          },
+          {
+            "id": "b09-dd-chieu",
+            "label": "Dời đô & Chiếu dời đô (1010)",
+            "keywords": ["Hoa Lư", "Đại La → Thăng Long", "rồng cuộn hổ ngồi"]
+          }
+        ]
+      },
+      {
+        "id": "b09-xaydung",
+        "label": "2. Xây dựng đất nước (>200 năm)",
+        "note": "Trang 40, 42",
+        "keywords": ["bộ máy thống nhất", "Phật giáo thịnh đạt"],
+        "children": [
+          {
+            "id": "b09-xd-kt",
+            "label": "Kinh tế & kiến trúc",
+            "keywords": ["nông nghiệp bội thu", "Chùa Một Cột"]
+          },
+          {
+            "id": "b09-xd-nv",
+            "label": "Nhân vật tiêu biểu",
+            "note": "Nguyên phi Ỷ Lan quê xã Gia Lâm, Hà Nội",
+            "keywords": ["Nguyên phi Ỷ Lan", "Từ Đạo Hạnh"]
+          }
+        ]
+      },
+      {
+        "id": "b09-chongtong",
+        "label": "3. Kháng chiến chống Tống (1075–1077)",
+        "note": "Trang 42–43",
+        "keywords": ["Lý Thường Kiệt", "thắng lợi"],
+        "children": [
+          {
+            "id": "b09-ct-chutruong",
+            "label": "Chủ trương chủ động",
+            "keywords": ["đánh trước chặn giặc", "sông Như Nguyệt"]
+          },
+          {
+            "id": "b09-ct-ketqua",
+            "label": "Chiến thắng 1077",
+            "keywords": ["Nam quốc sơn hà", "Quách Quỳ rút quân", "giảng hoà"]
+          }
+        ]
+      }
+    ]
+  },
+  "b10": {
+    "lessonId": "b10",
+    "title": "Bài 10: Triều Trần & Kháng chiến chống Mông – Nguyên",
+    "color": "#7C3AED",
+    "branches": [
+      {
+        "id": "b10-xaydung",
+        "label": "1. Xây dựng đất nước (1226)",
+        "note": "Trang 44–46",
+        "keywords": ["Trần Cảnh", "Thượng hoàng"],
+        "children": [
+          {
+            "id": "b10-xd-quandoi",
+            "label": "Quân đội quy củ",
+            "note": "Gia nô tài giỏi: Yết Kiêu, Dã Tượng",
+            "keywords": ["ngụ binh ư nông", "Trần Quốc Tuấn", "Yết Kiêu & Dã Tượng"]
+          },
+          {
+            "id": "b10-xd-giaoduc",
+            "label": "Giáo dục & khoa cử",
+            "note": "Thiên Trường (Ninh Bình); Chí Linh (Hải Phòng)",
+            "keywords": ["Tam khôi", "Nguyễn Hiền (13 tuổi)", "Chu Văn An"]
+          }
+        ]
+      },
+      {
+        "id": "b10-ba-lan",
+        "label": "2. Ba lần chống Mông – Nguyên",
+        "note": "Trang 47",
+        "keywords": ["1258", "1285", "1287–1288"],
+        "children": [
+          {
+            "id": "b10-bl-quyetam",
+            "label": "Ý chí quyết chiến",
+            "keywords": ["Trần Thủ Độ", "Hội nghị Bình Than", "Hội nghị Diên Hồng"]
+          },
+          {
+            "id": "b10-bl-tqt",
+            "label": "Trần Quốc Toản",
+            "note": "Bóp nát quả cam (Trang 47)",
+            "keywords": ["Phá cường địch, báo hoàng ân"]
+          }
+        ]
+      },
+      {
+        "id": "b10-bachdang",
+        "label": "3. Chiến thắng tiêu biểu",
+        "note": "Trang 48–49",
+        "keywords": ["Bạch Đằng 1288", "Ô Mã Nhi"],
+        "children": [
+          {
+            "id": "b10-bd-diadanh",
+            "label": "Địa danh thắng trận",
+            "note": "Hưng Yên, Hà Nội, Quảng Ninh – Hải Phòng",
+            "keywords": ["Đông Bộ Đầu", "Chương Dương", "Tây Kết, Hàm Tử"]
+          },
+          {
+            "id": "b10-bd-muuke",
+            "label": "Cách đánh Bạch Đằng",
+            "keywords": ["bãi cọc ngầm", "lợi dụng thuỷ triều", "nhử địch mai phục"]
+          }
+        ]
+      }
+    ]
+  },
+  "b12": {
+    "lessonId": "b12",
+    "title": "Bài 12: Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+    "color": "#C2410C",
+    "branches": [
+      {
+        "id": "b12-lamson",
+        "label": "1. Khởi nghĩa Lam Sơn (1418–1427)",
+        "note": "Trang 51–53",
+        "keywords": ["Lê Lợi", "Thanh Hoá", "10 năm"],
+        "children": [
+          {
+            "id": "b12-ls-nv",
+            "label": "Nhân vật & sự kiện mở đầu",
+            "keywords": ["Hội thề Lũng Nhai (1416)", "Nguyễn Trãi (Bình Ngô sách)", "Lê Lai cứu chúa"]
+          },
+          {
+            "id": "b12-ls-chilang",
+            "label": "Trận Chi Lăng (Lạng Sơn)",
+            "note": "Xã Chi Lăng, tỉnh Lạng Sơn (Trang 53)",
+            "keywords": ["ải Chi Lăng", "núi Mã Yên", "diệt Liễu Thăng"]
+          }
+        ]
+      },
+      {
+        "id": "b12-haule",
+        "label": "2. Triều Hậu Lê (1428)",
+        "note": "Trang 54",
+        "keywords": ["Đại Việt", "Đông Kinh (Thăng Long)"],
+        "children": [
+          {
+            "id": "b12-hl-ltt",
+            "label": "Thời thịnh đạt: Lê Thánh Tông (1460–1497)",
+            "keywords": ["Hồng Đức bản đồ", "Quốc triều hình luật", "bia Tiến sĩ Văn Miếu"]
+          }
+        ]
+      },
+      {
+        "id": "b12-vanhoc",
+        "label": "3. Văn học & khoa học",
+        "note": "Trang 54–55",
+        "keywords": ["Ngô Sỹ Liên", "Lương Thế Vinh"],
+        "children": [
+          {
+            "id": "b12-vh-tp",
+            "label": "Tác phẩm tiêu biểu",
+            "note": "Lương Thế Vinh quê xã Thành Lợi, Ninh Bình",
+            "keywords": ["Đại Việt sử ký toàn thư", "Đại thành toán pháp", "Trạng Lường"]
+          }
+        ]
+      }
+    ]
+  }
+}
